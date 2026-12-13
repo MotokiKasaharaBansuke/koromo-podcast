@@ -1,0 +1,18 @@
+[
+  {
+    "episode_number": 1,
+    "theme_index": 0,
+    "date": "2026-12-13",
+    "slug": "banso-ai-cs",
+    "guid": "koromo-podcast-ep01-banso-ai-cs",
+    "title": "AIサポート無人化の失敗と対策｜Klarna人間再採用と「人への引き継ぎ」3設計",
+    "description": "AIサポートの完全無人化でなぜ揺り戻しが起きているのか。700人分をAI化したKlarnaの人間再採用と、Intercom Finの1解決0.99ドルやZendesk AIの超過分1.50〜2.00ドル帯の成果課金に潜む落とし穴を一次情報から整理し、社員数30人ほどまでの少人数BtoB企業に向けた「AIと人の分担」3原則を約8分で解説します。\n\n※本番組は、衣株式会社が集めた一次情報をもとに、AI音声（音声合成）による2人対談形式でお届けしています。\n\n■ 関連リンク\n・知識の範囲でAIが答え、それ以外は人へ引き継ぐ小さな会社向けの問い合わせ窓口「Banso」\n14日間無料試用・カード不要・AI 50件まで・スタンダード相当\nhttps://banso.koromo.io/?utm_source=podcast&utm_medium=audio&utm_campaign=ep01-ai-cs\n\n■ チャプター（目次）\n00:00 「AIでサポート無人化」の潮目が変わった\n01:02 700人分をAI化したKlarnaが再び人を採用した理由\n02:37 1解決0.99ドル――成果課金モデルの見えにくい罠\n04:19 少人数BtoBの「AIと人の分担」3原則\n06:28 明日まず見直せる問い合わせ窓口の3チェック\n\n■ 主な一次出典（確認日：2026-12-13）\n・Klarna公式発表（2024年2月・230万件・700人分）：https://www.klarna.com/international/press/klarna-ai-assistant-handles-two-thirds-of-customer-service-chats-in-its-first-month/\n・Klarna CEO方針転換・人間再採用報道（2025年5月・Bloomberg取材を引用したFortune記事）：https://fortune.com/2025/05/09/klarna-ai-humans-return-on-investment/\n・Intercom Fin公式ヘルプ（1解決0.99ドル・みなし解決と非課金条件）：https://www.intercom.com/help/en/articles/9061614-fin-and-intercom-plans-explained\n・Intercom公式料金ガイド：https://www.intercom.com/learning-center/intercom-pricing\n・Zendesk AI公式解説（自動解決・検証済み解決）：https://www.zendesk.com/blog/zendesk-insights/innovation/ai-pricing-evolution/\n・Zendesk公式ヘルプ（Automated Resolutions）：https://support.zendesk.com/hc/en-us/articles/5352026794010-About-the-automated-resolutions-platform-prior-to-resolution-tiers\n\n運営：衣株式会社（https://koromo.io/）",
+    "audio_url": "https://github.com/MotokiKasaharaBansuke/koromo-podcast/releases/download/ep01/ep01-banso-ai-cs.m4a",
+    "youtube_url": "https://youtu.be/IJvkx3xpJxE",
+    "link": "https://youtu.be/IJvkx3xpJxE",
+    "duration_s": 472,
+    "file_bytes": 11874867,
+    "pub_date": "2026-12-13T19:45:01+09:00",
+    "bgm": "Spring In My Step / Silent Partner"
+  }
+]

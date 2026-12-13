@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:podcast="https://podcastindex.org/namespace/1.0">
+  <channel>
+    <title>海外×AI 少人数BtoB実務ラジオ</title>
+    <link>https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=show</link>
+    <language>ja</language>
+    <copyright>© 衣株式会社（koromo）</copyright>
+    <lastBuildDate>Sun, 13 Dec 2026 10:45:01 +0000</lastBuildDate>
+    <atom:link href="https://motokikasaharabansuke.github.io/koromo-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>海外の一次報道・公式仕様・実測データから、10人以下のBtoBチームが明日から使えるAIサポート・CRM・SEO/GEO・AI開発の実務設計を毎日8分の2人トークで整理します。運営：衣株式会社（koromo.io）。※本番組の音声はローカル音声合成AI（Drama 3）による解説です。</description>
+    <itunes:subtitle>海外の一次情報から、少人数BtoBのAI実務を8分で整理</itunes:subtitle>
+    <itunes:author>衣株式会社（koromo）</itunes:author>
+    <itunes:summary>海外の一次報道・公式仕様・実測データから、10人以下のBtoBチームが明日から使えるAIサポート・CRM・SEO/GEO・AI開発の実務設計を毎日8分の2人トークで整理します。運営：衣株式会社（koromo.io）。※本番組の音声はローカル音声合成AI（Drama 3）による解説です。</itunes:summary>
+    <itunes:type>episodic</itunes:type>
+    <itunes:owner>
+      <itunes:name>衣株式会社</itunes:name>
+      <itunes:email>support@koromo.io</itunes:email>
+    </itunes:owner>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://motokikasaharabansuke.github.io/koromo-podcast/cover.jpg"/>
+    <image>
+      <url>https://motokikasaharabansuke.github.io/koromo-podcast/cover.jpg</url>
+      <title>海外×AI 少人数BtoB実務ラジオ</title>
+      <link>https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=show</link>
+    </image>
+    <itunes:category text="Business">
+      <itunes:category text="Entrepreneurship"/>
+    </itunes:category>
+    <itunes:category text="Technology"/>
+    <podcast:locked>no</podcast:locked>
+    <item>
+      <title>AIサポート無人化の失敗と対策｜Klarna人間再採用と「人への引き継ぎ」3設計</title>
+      <itunes:title>AIサポート無人化の失敗と対策｜Klarna人間再採用と「人への引き継ぎ」3設計</itunes:title>
+      <description>AIサポートの完全無人化でなぜ揺り戻しが起きているのか。700人分をAI化したKlarnaの人間再採用と、Intercom Finの1解決0.99ドルやZendesk AIの超過分1.50〜2.00ドル帯の成果課金に潜む落とし穴を一次情報から整理し、社員数30人ほどまでの少人数BtoB企業に向けた「AIと人の分担」3原則を約8分で解説します。
+
+※本番組は、衣株式会社が集めた一次情報をもとに、AI音声（音声合成）による2人対談形式でお届けしています。
+
+■ 関連リンク
+・知識の範囲でAIが答え、それ以外は人へ引き継ぐ小さな会社向けの問い合わせ窓口「Banso」
+14日間無料試用・カード不要・AI 50件まで・スタンダード相当
+https://banso.koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep01-ai-cs
+
+■ チャプター（目次）
+00:00 「AIでサポート無人化」の潮目が変わった
+01:02 700人分をAI化したKlarnaが再び人を採用した理由
+02:37 1解決0.99ドル――成果課金モデルの見えにくい罠
+04:19 少人数BtoBの「AIと人の分担」3原則
+06:28 明日まず見直せる問い合わせ窓口の3チェック
+
+■ 主な一次出典（確認日：2026-12-13）
+・Klarna公式発表（2024年2月・230万件・700人分）：https://www.klarna.com/international/press/klarna-ai-assistant-handles-two-thirds-of-customer-service-chats-in-its-first-month/
+・Klarna CEO方針転換・人間再採用報道（2025年5月・Bloomberg取材を引用したFortune記事）：https://fortune.com/2025/05/09/klarna-ai-humans-return-on-investment/
+・Intercom Fin公式ヘルプ（1解決0.99ドル・みなし解決と非課金条件）：https://www.intercom.com/help/en/articles/9061614-fin-and-intercom-plans-explained
+・Intercom公式料金ガイド：https://www.intercom.com/learning-center/intercom-pricing
+・Zendesk AI公式解説（自動解決・検証済み解決）：https://www.zendesk.com/blog/zendesk-insights/innovation/ai-pricing-evolution/
+・Zendesk公式ヘルプ（Automated Resolutions）：https://support.zendesk.com/hc/en-us/articles/5352026794010-About-the-automated-resolutions-platform-prior-to-resolution-tiers
+
+運営：衣株式会社（https://koromo.io/）</description>
+      <itunes:summary>AIサポートの完全無人化でなぜ揺り戻しが起きているのか。700人分をAI化したKlarnaの人間再採用と、Intercom Finの1解決0.99ドルやZendesk AIの超過分1.50〜2.00ドル帯の成果課金に潜む落とし穴を一次情報から整理し、社員数30人ほどまでの少人数BtoB企業に向けた「AIと人の分担」3原則を約8分で解説します。
+
+※本番組は、衣株式会社が集めた一次情報をもとに、AI音声（音声合成）による2人対談形式でお届けしています。
+
+■ 関連リンク
+・知識の範囲でAIが答え、それ以外は人へ引き継ぐ小さな会社向けの問い合わせ窓口「Banso」
+14日間無料試用・カード不要・AI 50件まで・スタンダード相当
+https://banso.koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep01-ai-cs
+
+■ チャプター（目次）
+00:00 「AIでサポート無人化」の潮目が変わった
+01:02 700人分をAI化したKlarnaが再び人を採用した理由
+02:37 1解決0.99ドル――成果課金モデルの見えにくい罠
+04:19 少人数BtoBの「AIと人の分担」3原則
+06:28 明日まず見直せる問い合わせ窓口の3チェック
+
+■ 主な一次出典（確認日：2026-12-13）
+・Klarna公式発表（2024年2月・230万件・700人分）：https://www.klarna.com/international/press/klarna-ai-assistant-handles-two-thirds-of-customer-service-chats-in-its-first-month/
+・Klarna CEO方針転換・人間再採用報道（2025年5月・Bloomberg取材を引用したFortune記事）：https://fortune.com/2025/05/09/klarna-ai-humans-return-on-investment/
+・Intercom Fin公式ヘルプ（1解決0.99ドル・みなし解決と非課金条件）：https://www.intercom.com/help/en/articles/9061614-fin-and-intercom-plans-explained
+・Intercom公式料金ガイド：https://www.intercom.com/learning-center/intercom-pricing
+・Zendesk AI公式解説（自動解決・検証済み解決）：https://www.zendesk.com/blog/zendesk-insights/innovation/ai-pricing-evolution/
+・Zendesk公式ヘルプ（Automated Resolutions）：https://support.zendesk.com/hc/en-us/articles/5352026794010-About-the-automated-resolutions-platform-prior-to-resolution-tiers
+
+運営：衣株式会社（https://koromo.io/）</itunes:summary>
+      <link>https://youtu.be/IJvkx3xpJxE</link>
+      <guid isPermaLink="false">koromo-podcast-ep01-banso-ai-cs</guid>
+      <pubDate>Sun, 13 Dec 2026 10:45:01 +0000</pubDate>
+      <enclosure url="https://github.com/MotokiKasaharaBansuke/koromo-podcast/releases/download/ep01/ep01-banso-ai-cs.m4a" length="11874867" type="audio/x-m4a"/>
+      <itunes:duration>07:52</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>衣株式会社（koromo）</itunes:author>
+    </item>
+  </channel>
+</rss>
