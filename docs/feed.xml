@@ -8,7 +8,7 @@
     <link>https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=show</link>
     <language>ja</language>
     <copyright>© 衣株式会社（koromo）</copyright>
-    <lastBuildDate>Sun, 13 Dec 2026 11:53:21 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 11:58:38 +0000</lastBuildDate>
     <atom:link href="https://motokikasaharabansuke.github.io/koromo-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>海外の一次報道・公式仕様・実測データから、数人〜数十人規模の会社や現場チームが明日から使えるAIサポート・CRM・SEO・AI開発の実務設計を、毎日約8分の2人対談で整理します。運営：衣株式会社（koromo.io）。※本番組はAI音声（音声合成）による解説です。</description>
     <itunes:subtitle>海外の一次情報から、仕事に使えるAI実務を8分で整理</itunes:subtitle>
@@ -86,7 +86,7 @@ https://banso.koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaig
 運営：衣株式会社（https://koromo.io/）</itunes:summary>
       <link>https://youtu.be/IJvkx3xpJxE</link>
       <guid isPermaLink="false">koromo-podcast-ep01-banso-ai-cs</guid>
-      <pubDate>Sun, 13 Dec 2026 11:53:21 +0000</pubDate>
+      <pubDate>Sun, 13 Dec 2026 11:58:38 +0000</pubDate>
       <enclosure url="https://github.com/MotokiKasaharaBansuke/koromo-podcast/releases/download/ep01/ep01-banso-ai-cs.m4a" length="11874867" type="audio/x-m4a"/>
       <itunes:duration>07:52</itunes:duration>
       <itunes:episode>1</itunes:episode>
