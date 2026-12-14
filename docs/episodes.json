@@ -14,5 +14,21 @@
     "file_bytes": 11874867,
     "pub_date": "2026-12-13T20:58:38+09:00",
     "bgm": "Spring In My Step / Silent Partner"
+  },
+  {
+    "episode_number": 2,
+    "theme_index": 1,
+    "date": "2026-12-14",
+    "slug": "musubi-b2b-followup",
+    "guid": "koromo-podcast-ep02-musubi-b2b-followup",
+    "title": "BtoB資料請求・問い合わせ対応｜営業回避67%と無返信63.5%を超える追客3設計",
+    "description": "BtoBの資料請求や問い合わせ対応でなぜ商談につながらないのか。Gartner 2026年調査（営業回避67%）、6sense 2026年調査（4,611名・接触前に本命が82%決定）、RevenueHeroの1,000社実測（無返信63.5%・平均1日5時間17分）、HBR研究を一次情報から整理し、社員30人規模までの兼務チームが明日から見直せる「追客3設計」を約10分で解説します。\n\n※本番組は、衣株式会社が集めた一次情報をもとに、AI音声（音声合成）による2人対談形式で分かりやすく解説する音声コンテンツです。\n\n■ チャプター（目次）\n00:00 なぜ資料請求が増えても商談につながらないのか\n01:40 接触前に6割終了・本命勝率82%の最新データ\n04:08 1,000社実測で63.5%が無返信という現場の罠\n06:08 海外調査をそのまま鵜呑みにしないための注意点\n07:56 兼務チームが明日から直せる問い合わせ追客3設計\n\n■ 関連リンク\n・資料請求のあとに見たページを顧客ごとに並べる顧客台帳「musubi」（7日間無料試用・カード登録不要・メンバー3人・メール100通まで）：https://musubi.koromo.io/?utm_source=podcast&utm_medium=audio&utm_campaign=ep02-musubi-b2b-followup\n・自社の業務への AI 組み込み・開発のご相談（衣株式会社 / koromo）：https://koromo.io/?utm_source=podcast&utm_medium=audio&utm_campaign=ep02-musubi-b2b-followup\n\n■ 主な一次出典（確認日：2026-12-14）\n・Gartner 公式プレスリリース（2026年3月9日・B2B購買者646名調査・67%が営業担当なしを希望）：https://www.gartner.com/en/newsroom/press-releases/2026-03-09-gartner-sales-survey-finds-67-percent-of-b2b-buyers-prefer-a-rep-free-experience\n・6sense 公式リリース「2026 Global B2B Buyer Experience Report」（2026年11月2日・4,611名調査・本命勝率82%・初日候補92%）：https://6sense.com/news/6sense-research-finds-that-vendors-need-to-be-known-and-preferred-before-the-buying-journey-begins\n・SaaStr（Jason Lemkin 氏による 6sense 2026年レポート詳細分析・前提と限界）：https://www.saastr.com/5-interesting-learnings-from-6senses-2026-b2b-buyer-experience-report-92-of-winners-were-on-the-day-1-shortlist-82-of-buyers-picked-their-pre-contact-favorite-and-llm-use-fell-to-81/\n・RevenueHero 実測調査（2024年3月20日・B2B企業1,000社へのデモ依頼返信テスト）：https://www.revenuehero.io/blog/b2b-lead-response-times\n・Harvard Business Review「The Short Life of Online Sales Leads」（米国2,241社・125万件のリード分析）：https://store.hbr.org/product/the-short-life-of-online-sales-leads/F1103B\n\n運営：衣株式会社（https://koromo.io/）",
+    "audio_url": "https://github.com/MotokiKasaharaBansuke/koromo-podcast/releases/download/ep02/ep02-musubi-b2b-followup.m4a",
+    "youtube_url": "https://youtu.be/rwAWbAgGhlA",
+    "link": "https://youtu.be/rwAWbAgGhlA",
+    "duration_s": 642,
+    "file_bytes": 16177360,
+    "pub_date": "2026-12-14T14:12:55+09:00",
+    "bgm": "Spring In My Step / Silent Partner"
   }
 ]

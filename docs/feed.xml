@@ -8,7 +8,7 @@
     <link>https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=show</link>
     <language>ja</language>
     <copyright>© 衣株式会社（koromo）</copyright>
-    <lastBuildDate>Sun, 13 Dec 2026 11:58:38 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 05:12:55 +0000</lastBuildDate>
     <atom:link href="https://motokikasaharabansuke.github.io/koromo-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>海外の一次報道・公式仕様・実測データから、数人〜数十人規模の会社や現場チームが明日から使えるAIサポート・CRM・SEO・AI開発の実務設計を、毎日約8分の2人対談で整理します。運営：衣株式会社（koromo.io）。※本番組はAI音声（音声合成）による解説です。</description>
     <itunes:subtitle>海外の一次情報から、仕事に使えるAI実務を8分で整理</itunes:subtitle>
@@ -31,6 +31,65 @@
     </itunes:category>
     <itunes:category text="Technology"/>
     <podcast:locked>no</podcast:locked>
+    <item>
+      <title>BtoB資料請求・問い合わせ対応｜営業回避67%と無返信63.5%を超える追客3設計</title>
+      <itunes:title>BtoB資料請求・問い合わせ対応｜営業回避67%と無返信63.5%を超える追客3設計</itunes:title>
+      <description>BtoBの資料請求や問い合わせ対応でなぜ商談につながらないのか。Gartner 2026年調査（営業回避67%）、6sense 2026年調査（4,611名・接触前に本命が82%決定）、RevenueHeroの1,000社実測（無返信63.5%・平均1日5時間17分）、HBR研究を一次情報から整理し、社員30人規模までの兼務チームが明日から見直せる「追客3設計」を約10分で解説します。
+
+※本番組は、衣株式会社が集めた一次情報をもとに、AI音声（音声合成）による2人対談形式で分かりやすく解説する音声コンテンツです。
+
+■ チャプター（目次）
+00:00 なぜ資料請求が増えても商談につながらないのか
+01:40 接触前に6割終了・本命勝率82%の最新データ
+04:08 1,000社実測で63.5%が無返信という現場の罠
+06:08 海外調査をそのまま鵜呑みにしないための注意点
+07:56 兼務チームが明日から直せる問い合わせ追客3設計
+
+■ 関連リンク
+・資料請求のあとに見たページを顧客ごとに並べる顧客台帳「musubi」（7日間無料試用・カード登録不要・メンバー3人・メール100通まで）：https://musubi.koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep02-musubi-b2b-followup
+・自社の業務への AI 組み込み・開発のご相談（衣株式会社 / koromo）：https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep02-musubi-b2b-followup
+
+■ 主な一次出典（確認日：2026-12-14）
+・Gartner 公式プレスリリース（2026年3月9日・B2B購買者646名調査・67%が営業担当なしを希望）：https://www.gartner.com/en/newsroom/press-releases/2026-03-09-gartner-sales-survey-finds-67-percent-of-b2b-buyers-prefer-a-rep-free-experience
+・6sense 公式リリース「2026 Global B2B Buyer Experience Report」（2026年11月2日・4,611名調査・本命勝率82%・初日候補92%）：https://6sense.com/news/6sense-research-finds-that-vendors-need-to-be-known-and-preferred-before-the-buying-journey-begins
+・SaaStr（Jason Lemkin 氏による 6sense 2026年レポート詳細分析・前提と限界）：https://www.saastr.com/5-interesting-learnings-from-6senses-2026-b2b-buyer-experience-report-92-of-winners-were-on-the-day-1-shortlist-82-of-buyers-picked-their-pre-contact-favorite-and-llm-use-fell-to-81/
+・RevenueHero 実測調査（2024年3月20日・B2B企業1,000社へのデモ依頼返信テスト）：https://www.revenuehero.io/blog/b2b-lead-response-times
+・Harvard Business Review「The Short Life of Online Sales Leads」（米国2,241社・125万件のリード分析）：https://store.hbr.org/product/the-short-life-of-online-sales-leads/F1103B
+
+運営：衣株式会社（https://koromo.io/）</description>
+      <itunes:summary>BtoBの資料請求や問い合わせ対応でなぜ商談につながらないのか。Gartner 2026年調査（営業回避67%）、6sense 2026年調査（4,611名・接触前に本命が82%決定）、RevenueHeroの1,000社実測（無返信63.5%・平均1日5時間17分）、HBR研究を一次情報から整理し、社員30人規模までの兼務チームが明日から見直せる「追客3設計」を約10分で解説します。
+
+※本番組は、衣株式会社が集めた一次情報をもとに、AI音声（音声合成）による2人対談形式で分かりやすく解説する音声コンテンツです。
+
+■ チャプター（目次）
+00:00 なぜ資料請求が増えても商談につながらないのか
+01:40 接触前に6割終了・本命勝率82%の最新データ
+04:08 1,000社実測で63.5%が無返信という現場の罠
+06:08 海外調査をそのまま鵜呑みにしないための注意点
+07:56 兼務チームが明日から直せる問い合わせ追客3設計
+
+■ 関連リンク
+・資料請求のあとに見たページを顧客ごとに並べる顧客台帳「musubi」（7日間無料試用・カード登録不要・メンバー3人・メール100通まで）：https://musubi.koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep02-musubi-b2b-followup
+・自社の業務への AI 組み込み・開発のご相談（衣株式会社 / koromo）：https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep02-musubi-b2b-followup
+
+■ 主な一次出典（確認日：2026-12-14）
+・Gartner 公式プレスリリース（2026年3月9日・B2B購買者646名調査・67%が営業担当なしを希望）：https://www.gartner.com/en/newsroom/press-releases/2026-03-09-gartner-sales-survey-finds-67-percent-of-b2b-buyers-prefer-a-rep-free-experience
+・6sense 公式リリース「2026 Global B2B Buyer Experience Report」（2026年11月2日・4,611名調査・本命勝率82%・初日候補92%）：https://6sense.com/news/6sense-research-finds-that-vendors-need-to-be-known-and-preferred-before-the-buying-journey-begins
+・SaaStr（Jason Lemkin 氏による 6sense 2026年レポート詳細分析・前提と限界）：https://www.saastr.com/5-interesting-learnings-from-6senses-2026-b2b-buyer-experience-report-92-of-winners-were-on-the-day-1-shortlist-82-of-buyers-picked-their-pre-contact-favorite-and-llm-use-fell-to-81/
+・RevenueHero 実測調査（2024年3月20日・B2B企業1,000社へのデモ依頼返信テスト）：https://www.revenuehero.io/blog/b2b-lead-response-times
+・Harvard Business Review「The Short Life of Online Sales Leads」（米国2,241社・125万件のリード分析）：https://store.hbr.org/product/the-short-life-of-online-sales-leads/F1103B
+
+運営：衣株式会社（https://koromo.io/）</itunes:summary>
+      <link>https://youtu.be/rwAWbAgGhlA</link>
+      <guid isPermaLink="false">koromo-podcast-ep02-musubi-b2b-followup</guid>
+      <pubDate>Mon, 14 Dec 2026 05:12:55 +0000</pubDate>
+      <enclosure url="https://github.com/MotokiKasaharaBansuke/koromo-podcast/releases/download/ep02/ep02-musubi-b2b-followup.m4a" length="16177360" type="audio/x-m4a"/>
+      <itunes:duration>10:42</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>衣株式会社（koromo）</itunes:author>
+    </item>
     <item>
       <title>AIサポート無人化の失敗と対策｜Klarna人間再採用と「人への引き継ぎ」3設計</title>
       <itunes:title>AIサポート無人化の失敗と対策｜Klarna人間再採用と「人への引き継ぎ」3設計</itunes:title>
