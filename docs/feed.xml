@@ -8,7 +8,7 @@
     <link>https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=show</link>
     <language>ja</language>
     <copyright>© 衣株式会社（koromo）</copyright>
-    <lastBuildDate>Mon, 14 Dec 2026 05:12:55 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 05:18:24 +0000</lastBuildDate>
     <atom:link href="https://motokikasaharabansuke.github.io/koromo-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>海外の一次報道・公式仕様・実測データから、数人〜数十人規模の会社や現場チームが明日から使えるAIサポート・CRM・SEO・AI開発の実務設計を、毎日約8分の2人対談で整理します。運営：衣株式会社（koromo.io）。※本番組はAI音声（音声合成）による解説です。</description>
     <itunes:subtitle>海外の一次情報から、仕事に使えるAI実務を8分で整理</itunes:subtitle>
@@ -31,6 +31,65 @@
     </itunes:category>
     <itunes:category text="Technology"/>
     <podcast:locked>no</podcast:locked>
+    <item>
+      <title>AI検索・SEO集客｜Google1位でもクリック58%減、でも成約率4.4倍を掴む記事とLP3設計</title>
+      <itunes:title>AI検索・SEO集客｜Google1位でもクリック58%減、でも成約率4.4倍を掴む記事とLP3設計</itunes:title>
+      <description>AI検索・SEO集客のルールはどう変わったのか。Google 1位でもクリック率が58%低下するAhrefs 2026年調査（30万語）、AI要約でクリック率が15%から8%へ半減・要約内リンク1%のPew Research Center調査（900名・68,879検索）、一方でAI検索経由の訪問者は成約率4.4倍・ChatGPT引用の約9割が21位以下というSemrush調査を一次情報から整理し、少人数チームが明日から見直せる「記事とLPの3設計」を約12分で解説します。
+
+※本番組は、衣株式会社が集めた一次情報をもとに、AI音声（音声合成）による2人対談形式で分かりやすく解説する音声コンテンツです。
+
+■ チャプター（目次）
+00:00 Google1位でもクリック58%減――検索集客の前提が変わった
+01:53 Ahrefs30万語とPew900名ログが示すゼロクリックの現実
+04:28 成約率4.4倍・ChatGPT引用の約9割は検索21位以下
+07:38 海外調査をそのまま鵜呑みにしない3つの確認ポイント
+09:12 少人数チームが明日から直すAI検索時代の記事とLP3設計
+
+■ 関連リンク
+・検索データから狙うキーワードを選び、品質チェック済みでSEO記事を下書きする「つむぎ」（クレジットカード不要・記事2本分まで無料）：https://tsumugi.koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep03-tsumugi-nobori-ai-search
+・フォーム付きLPもサイトもひとつの画面で作ってすぐ直せる「のぼり / Nobori」（Freeプラン無料・サイト1つ・月間訪問1万・フォーム回答月100件まで）：https://nobori.koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep03-tsumugi-nobori-ai-search
+・自社の業務への AI 組み込み・開発のご相談（衣株式会社 / koromo）：https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep03-tsumugi-nobori-ai-search
+
+■ 主な一次出典（確認日：2026-12-15）
+・Ahrefs 公式アップデート調査（2026年2月4日・30万キーワード分析・AI OverviewsありでGoogle1位CTR 58%低下）：https://ahrefs.com/blog/ai-overviews-reduce-clicks-update/
+・Ahrefs 初回調査（2025年4月・AI OverviewsありでGoogle1位CTR 34.5%低下）：https://ahrefs.com/blog/ai-overviews-reduce-clicks/
+・Pew Research Center 公式調査（2025年7月22日・米成人900名・68,879件のGoogle検索行動ログ分析）：https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/
+・Semrush 公式 AI 検索調査（2025年7月21日・500超トピック分析・LLM訪問者4.4倍・ChatGPT引用90%が21位以下・企業サイト比率50%）：https://www.semrush.com/blog/ai-search-seo-traffic-study/
+
+運営：衣株式会社（https://koromo.io/）</description>
+      <itunes:summary>AI検索・SEO集客のルールはどう変わったのか。Google 1位でもクリック率が58%低下するAhrefs 2026年調査（30万語）、AI要約でクリック率が15%から8%へ半減・要約内リンク1%のPew Research Center調査（900名・68,879検索）、一方でAI検索経由の訪問者は成約率4.4倍・ChatGPT引用の約9割が21位以下というSemrush調査を一次情報から整理し、少人数チームが明日から見直せる「記事とLPの3設計」を約12分で解説します。
+
+※本番組は、衣株式会社が集めた一次情報をもとに、AI音声（音声合成）による2人対談形式で分かりやすく解説する音声コンテンツです。
+
+■ チャプター（目次）
+00:00 Google1位でもクリック58%減――検索集客の前提が変わった
+01:53 Ahrefs30万語とPew900名ログが示すゼロクリックの現実
+04:28 成約率4.4倍・ChatGPT引用の約9割は検索21位以下
+07:38 海外調査をそのまま鵜呑みにしない3つの確認ポイント
+09:12 少人数チームが明日から直すAI検索時代の記事とLP3設計
+
+■ 関連リンク
+・検索データから狙うキーワードを選び、品質チェック済みでSEO記事を下書きする「つむぎ」（クレジットカード不要・記事2本分まで無料）：https://tsumugi.koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep03-tsumugi-nobori-ai-search
+・フォーム付きLPもサイトもひとつの画面で作ってすぐ直せる「のぼり / Nobori」（Freeプラン無料・サイト1つ・月間訪問1万・フォーム回答月100件まで）：https://nobori.koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep03-tsumugi-nobori-ai-search
+・自社の業務への AI 組み込み・開発のご相談（衣株式会社 / koromo）：https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep03-tsumugi-nobori-ai-search
+
+■ 主な一次出典（確認日：2026-12-15）
+・Ahrefs 公式アップデート調査（2026年2月4日・30万キーワード分析・AI OverviewsありでGoogle1位CTR 58%低下）：https://ahrefs.com/blog/ai-overviews-reduce-clicks-update/
+・Ahrefs 初回調査（2025年4月・AI OverviewsありでGoogle1位CTR 34.5%低下）：https://ahrefs.com/blog/ai-overviews-reduce-clicks/
+・Pew Research Center 公式調査（2025年7月22日・米成人900名・68,879件のGoogle検索行動ログ分析）：https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/
+・Semrush 公式 AI 検索調査（2025年7月21日・500超トピック分析・LLM訪問者4.4倍・ChatGPT引用90%が21位以下・企業サイト比率50%）：https://www.semrush.com/blog/ai-search-seo-traffic-study/
+
+運営：衣株式会社（https://koromo.io/）</itunes:summary>
+      <link>https://youtu.be/rYhWX97unuY</link>
+      <guid isPermaLink="false">koromo-podcast-ep03-tsumugi-nobori-ai-search</guid>
+      <pubDate>Tue, 15 Dec 2026 05:18:24 +0000</pubDate>
+      <enclosure url="https://github.com/MotokiKasaharaBansuke/koromo-podcast/releases/download/ep03/ep03-tsumugi-nobori-ai-search.m4a" length="19304341" type="audio/x-m4a"/>
+      <itunes:duration>12:43</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>衣株式会社（koromo）</itunes:author>
+    </item>
     <item>
       <title>BtoB資料請求・問い合わせ対応｜営業回避67%と無返信63.5%を超える追客3設計</title>
       <itunes:title>BtoB資料請求・問い合わせ対応｜営業回避67%と無返信63.5%を超える追客3設計</itunes:title>

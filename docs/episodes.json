@@ -30,5 +30,21 @@
     "file_bytes": 16177360,
     "pub_date": "2026-12-14T14:12:55+09:00",
     "bgm": "Spring In My Step / Silent Partner"
+  },
+  {
+    "episode_number": 3,
+    "theme_index": 2,
+    "date": "2026-12-15",
+    "slug": "tsumugi-nobori-ai-search",
+    "guid": "koromo-podcast-ep03-tsumugi-nobori-ai-search",
+    "title": "AI検索・SEO集客｜Google1位でもクリック58%減、でも成約率4.4倍を掴む記事とLP3設計",
+    "description": "AI検索・SEO集客のルールはどう変わったのか。Google 1位でもクリック率が58%低下するAhrefs 2026年調査（30万語）、AI要約でクリック率が15%から8%へ半減・要約内リンク1%のPew Research Center調査（900名・68,879検索）、一方でAI検索経由の訪問者は成約率4.4倍・ChatGPT引用の約9割が21位以下というSemrush調査を一次情報から整理し、少人数チームが明日から見直せる「記事とLPの3設計」を約12分で解説します。\n\n※本番組は、衣株式会社が集めた一次情報をもとに、AI音声（音声合成）による2人対談形式で分かりやすく解説する音声コンテンツです。\n\n■ チャプター（目次）\n00:00 Google1位でもクリック58%減――検索集客の前提が変わった\n01:53 Ahrefs30万語とPew900名ログが示すゼロクリックの現実\n04:28 成約率4.4倍・ChatGPT引用の約9割は検索21位以下\n07:38 海外調査をそのまま鵜呑みにしない3つの確認ポイント\n09:12 少人数チームが明日から直すAI検索時代の記事とLP3設計\n\n■ 関連リンク\n・検索データから狙うキーワードを選び、品質チェック済みでSEO記事を下書きする「つむぎ」（クレジットカード不要・記事2本分まで無料）：https://tsumugi.koromo.io/?utm_source=podcast&utm_medium=audio&utm_campaign=ep03-tsumugi-nobori-ai-search\n・フォーム付きLPもサイトもひとつの画面で作ってすぐ直せる「のぼり / Nobori」（Freeプラン無料・サイト1つ・月間訪問1万・フォーム回答月100件まで）：https://nobori.koromo.io/?utm_source=podcast&utm_medium=audio&utm_campaign=ep03-tsumugi-nobori-ai-search\n・自社の業務への AI 組み込み・開発のご相談（衣株式会社 / koromo）：https://koromo.io/?utm_source=podcast&utm_medium=audio&utm_campaign=ep03-tsumugi-nobori-ai-search\n\n■ 主な一次出典（確認日：2026-12-15）\n・Ahrefs 公式アップデート調査（2026年2月4日・30万キーワード分析・AI OverviewsありでGoogle1位CTR 58%低下）：https://ahrefs.com/blog/ai-overviews-reduce-clicks-update/\n・Ahrefs 初回調査（2025年4月・AI OverviewsありでGoogle1位CTR 34.5%低下）：https://ahrefs.com/blog/ai-overviews-reduce-clicks/\n・Pew Research Center 公式調査（2025年7月22日・米成人900名・68,879件のGoogle検索行動ログ分析）：https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/\n・Semrush 公式 AI 検索調査（2025年7月21日・500超トピック分析・LLM訪問者4.4倍・ChatGPT引用90%が21位以下・企業サイト比率50%）：https://www.semrush.com/blog/ai-search-seo-traffic-study/\n\n運営：衣株式会社（https://koromo.io/）",
+    "audio_url": "https://github.com/MotokiKasaharaBansuke/koromo-podcast/releases/download/ep03/ep03-tsumugi-nobori-ai-search.m4a",
+    "youtube_url": "https://youtu.be/rYhWX97unuY",
+    "link": "https://youtu.be/rYhWX97unuY",
+    "duration_s": 763,
+    "file_bytes": 19304341,
+    "pub_date": "2026-12-15T14:18:24+09:00",
+    "bgm": "Spring In My Step / Silent Partner"
   }
 ]
