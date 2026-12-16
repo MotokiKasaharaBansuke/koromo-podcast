@@ -8,7 +8,7 @@
     <link>https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=show</link>
     <language>ja</language>
     <copyright>© 衣株式会社（koromo）</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 05:18:24 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 05:18:13 +0000</lastBuildDate>
     <atom:link href="https://motokikasaharabansuke.github.io/koromo-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>海外の一次報道・公式仕様・実測データから、数人〜数十人規模の会社や現場チームが明日から使えるAIサポート・CRM・SEO・AI開発の実務設計を、毎日約8分の2人対談で整理します。運営：衣株式会社（koromo.io）。※本番組はAI音声（音声合成）による解説です。</description>
     <itunes:subtitle>海外の一次情報から、仕事に使えるAI実務を8分で整理</itunes:subtitle>
@@ -31,6 +31,67 @@
     </itunes:category>
     <itunes:category text="Technology"/>
     <podcast:locked>no</podcast:locked>
+    <item>
+      <title>AI開発・AI導入の罠｜「20%速い錯覚」と40%中止を超える、手戻りしない3設計</title>
+      <itunes:title>AI開発・AI導入の罠｜「20%速い錯覚」と40%中止を超える、手戻りしない3設計</itunes:title>
+      <description>AI開発や業務へのAI導入で「速くなった気がする」のに手戻りや実証実験止まりが増えるのはなぜか。熟練開発者16名・246課題の実測で「体感＋20%・実測19%遅い」を示したMETRのランダム化比較試験（2025年7月）と2026年2月続報、技術者約5,000名調査で「AIは組織の土台を増幅する増幅器」と結論づけたGoogle DORA 2025レポート、2027年末までにエージェンティックAI案件の40%超が中止と予測したGartner発表を一次情報から整理し、社員数人〜30人規模のチームが明日から見直せる「手戻りしない3設計」を約9分半で解説します。
+
+※本番組は、衣株式会社が集めた一次情報をもとに、AI音声（音声合成）による2人対談形式で分かりやすく解説する音声コンテンツです。
+
+■ チャプター（目次）
+00:00 AI導入で「速くなった気がする」のに進まない理由
+01:19 METR実験「体感プラス20%・実測19%遅い」と2026年続報
+03:49 DORA5千人調査「AIは増幅器」とGartner40%中止予測
+06:04 海外の数字を鵜呑みにしない3つの確認ポイント
+07:20 少人数チームが手戻りを防ぐAI実務の3設計
+
+■ 関連リンク
+・会議の約束と決まったことをボット不参加・音声非保存でMacに残す「Recall」（アカウント登録不要・文字起こし無料・上限なし／直近30日表示・要約無料）：https://recall.koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep04-ai-dev-amplifier-design
+・顧客との資料・やりとり・議事録・決定タイムラインを案件ごとのRoomにまとめる「Terasu」（クレジットカード不要・14日間無料試用、終了後はFree ¥0）：https://terasu.koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep04-ai-dev-amplifier-design
+・自社の業務への AI 組み込み・開発のご相談（衣株式会社 / koromo）：https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep04-ai-dev-amplifier-design
+
+■ 主な一次出典（確認日：2026-12-16）
+・METR 公式レポート（2025年7月10日・熟練開発者16名・246課題RCT・予想24%短縮・体感20%短縮・実測19%遅延）：https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/
+・METR 公式続報（2026年2月24日・エージェント型ツール移行後の再実験と選別バイアスによる設計変更）：https://metr.org/blog/2026-02-24-uplift-update/
+・Google Cloud 公式ブログ（2025年9月24日・2025 DORA Report 発表・約5,000名調査・AI利用90%・安定性との負の相関）：https://cloud.google.com/blog/products/ai-machine-learning/announcing-the-2025-dora-report
+・Google DORA 2025年レポート公式ページ（State of AI-assisted Software Development）：https://dora.dev/research/2025/dora-report/
+・Gartner 公式プレスリリース（2025年6月25日・2027年末までにエージェンティックAI案件の40%超が中止・本物のベンダー約130社）：https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027
+
+運営：衣株式会社（https://koromo.io/）</description>
+      <itunes:summary>AI開発や業務へのAI導入で「速くなった気がする」のに手戻りや実証実験止まりが増えるのはなぜか。熟練開発者16名・246課題の実測で「体感＋20%・実測19%遅い」を示したMETRのランダム化比較試験（2025年7月）と2026年2月続報、技術者約5,000名調査で「AIは組織の土台を増幅する増幅器」と結論づけたGoogle DORA 2025レポート、2027年末までにエージェンティックAI案件の40%超が中止と予測したGartner発表を一次情報から整理し、社員数人〜30人規模のチームが明日から見直せる「手戻りしない3設計」を約9分半で解説します。
+
+※本番組は、衣株式会社が集めた一次情報をもとに、AI音声（音声合成）による2人対談形式で分かりやすく解説する音声コンテンツです。
+
+■ チャプター（目次）
+00:00 AI導入で「速くなった気がする」のに進まない理由
+01:19 METR実験「体感プラス20%・実測19%遅い」と2026年続報
+03:49 DORA5千人調査「AIは増幅器」とGartner40%中止予測
+06:04 海外の数字を鵜呑みにしない3つの確認ポイント
+07:20 少人数チームが手戻りを防ぐAI実務の3設計
+
+■ 関連リンク
+・会議の約束と決まったことをボット不参加・音声非保存でMacに残す「Recall」（アカウント登録不要・文字起こし無料・上限なし／直近30日表示・要約無料）：https://recall.koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep04-ai-dev-amplifier-design
+・顧客との資料・やりとり・議事録・決定タイムラインを案件ごとのRoomにまとめる「Terasu」（クレジットカード不要・14日間無料試用、終了後はFree ¥0）：https://terasu.koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep04-ai-dev-amplifier-design
+・自社の業務への AI 組み込み・開発のご相談（衣株式会社 / koromo）：https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep04-ai-dev-amplifier-design
+
+■ 主な一次出典（確認日：2026-12-16）
+・METR 公式レポート（2025年7月10日・熟練開発者16名・246課題RCT・予想24%短縮・体感20%短縮・実測19%遅延）：https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/
+・METR 公式続報（2026年2月24日・エージェント型ツール移行後の再実験と選別バイアスによる設計変更）：https://metr.org/blog/2026-02-24-uplift-update/
+・Google Cloud 公式ブログ（2025年9月24日・2025 DORA Report 発表・約5,000名調査・AI利用90%・安定性との負の相関）：https://cloud.google.com/blog/products/ai-machine-learning/announcing-the-2025-dora-report
+・Google DORA 2025年レポート公式ページ（State of AI-assisted Software Development）：https://dora.dev/research/2025/dora-report/
+・Gartner 公式プレスリリース（2025年6月25日・2027年末までにエージェンティックAI案件の40%超が中止・本物のベンダー約130社）：https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027
+
+運営：衣株式会社（https://koromo.io/）</itunes:summary>
+      <link>https://youtu.be/45TqvNX1W1E</link>
+      <guid isPermaLink="false">koromo-podcast-ep04-ai-dev-amplifier-design</guid>
+      <pubDate>Wed, 16 Dec 2026 05:18:13 +0000</pubDate>
+      <enclosure url="https://github.com/MotokiKasaharaBansuke/koromo-podcast/releases/download/ep04/ep04-ai-dev-amplifier-design.m4a" length="14391895" type="audio/x-m4a"/>
+      <itunes:duration>09:30</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>衣株式会社（koromo）</itunes:author>
+    </item>
     <item>
       <title>AI検索・SEO集客｜Google1位でもクリック58%減、でも成約率4.4倍を掴む記事とLP3設計</title>
       <itunes:title>AI検索・SEO集客｜Google1位でもクリック58%減、でも成約率4.4倍を掴む記事とLP3設計</itunes:title>

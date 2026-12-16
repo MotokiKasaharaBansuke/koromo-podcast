@@ -46,5 +46,21 @@
     "file_bytes": 19304341,
     "pub_date": "2026-12-15T14:18:24+09:00",
     "bgm": "Spring In My Step / Silent Partner"
+  },
+  {
+    "episode_number": 4,
+    "theme_index": 3,
+    "date": "2026-12-16",
+    "slug": "ai-dev-amplifier-design",
+    "guid": "koromo-podcast-ep04-ai-dev-amplifier-design",
+    "title": "AI開発・AI導入の罠｜「20%速い錯覚」と40%中止を超える、手戻りしない3設計",
+    "description": "AI開発や業務へのAI導入で「速くなった気がする」のに手戻りや実証実験止まりが増えるのはなぜか。熟練開発者16名・246課題の実測で「体感＋20%・実測19%遅い」を示したMETRのランダム化比較試験（2025年7月）と2026年2月続報、技術者約5,000名調査で「AIは組織の土台を増幅する増幅器」と結論づけたGoogle DORA 2025レポート、2027年末までにエージェンティックAI案件の40%超が中止と予測したGartner発表を一次情報から整理し、社員数人〜30人規模のチームが明日から見直せる「手戻りしない3設計」を約9分半で解説します。\n\n※本番組は、衣株式会社が集めた一次情報をもとに、AI音声（音声合成）による2人対談形式で分かりやすく解説する音声コンテンツです。\n\n■ チャプター（目次）\n00:00 AI導入で「速くなった気がする」のに進まない理由\n01:19 METR実験「体感プラス20%・実測19%遅い」と2026年続報\n03:49 DORA5千人調査「AIは増幅器」とGartner40%中止予測\n06:04 海外の数字を鵜呑みにしない3つの確認ポイント\n07:20 少人数チームが手戻りを防ぐAI実務の3設計\n\n■ 関連リンク\n・会議の約束と決まったことをボット不参加・音声非保存でMacに残す「Recall」（アカウント登録不要・文字起こし無料・上限なし／直近30日表示・要約無料）：https://recall.koromo.io/?utm_source=podcast&utm_medium=audio&utm_campaign=ep04-ai-dev-amplifier-design\n・顧客との資料・やりとり・議事録・決定タイムラインを案件ごとのRoomにまとめる「Terasu」（クレジットカード不要・14日間無料試用、終了後はFree ¥0）：https://terasu.koromo.io/?utm_source=podcast&utm_medium=audio&utm_campaign=ep04-ai-dev-amplifier-design\n・自社の業務への AI 組み込み・開発のご相談（衣株式会社 / koromo）：https://koromo.io/?utm_source=podcast&utm_medium=audio&utm_campaign=ep04-ai-dev-amplifier-design\n\n■ 主な一次出典（確認日：2026-12-16）\n・METR 公式レポート（2025年7月10日・熟練開発者16名・246課題RCT・予想24%短縮・体感20%短縮・実測19%遅延）：https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/\n・METR 公式続報（2026年2月24日・エージェント型ツール移行後の再実験と選別バイアスによる設計変更）：https://metr.org/blog/2026-02-24-uplift-update/\n・Google Cloud 公式ブログ（2025年9月24日・2025 DORA Report 発表・約5,000名調査・AI利用90%・安定性との負の相関）：https://cloud.google.com/blog/products/ai-machine-learning/announcing-the-2025-dora-report\n・Google DORA 2025年レポート公式ページ（State of AI-assisted Software Development）：https://dora.dev/research/2025/dora-report/\n・Gartner 公式プレスリリース（2025年6月25日・2027年末までにエージェンティックAI案件の40%超が中止・本物のベンダー約130社）：https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027\n\n運営：衣株式会社（https://koromo.io/）",
+    "audio_url": "https://github.com/MotokiKasaharaBansuke/koromo-podcast/releases/download/ep04/ep04-ai-dev-amplifier-design.m4a",
+    "youtube_url": "https://youtu.be/45TqvNX1W1E",
+    "link": "https://youtu.be/45TqvNX1W1E",
+    "duration_s": 570,
+    "file_bytes": 14391895,
+    "pub_date": "2026-12-16T14:18:13+09:00",
+    "bgm": "Spring In My Step / Silent Partner"
   }
 ]
