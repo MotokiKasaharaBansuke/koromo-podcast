@@ -8,7 +8,7 @@
     <link>https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=show</link>
     <language>ja</language>
     <copyright>© 衣株式会社（koromo）</copyright>
-    <lastBuildDate>Wed, 16 Dec 2026 05:18:13 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 05:15:25 +0000</lastBuildDate>
     <atom:link href="https://motokikasaharabansuke.github.io/koromo-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>海外の一次報道・公式仕様・実測データから、数人〜数十人規模の会社や現場チームが明日から使えるAIサポート・CRM・SEO・AI開発の実務設計を、毎日約8分の2人対談で整理します。運営：衣株式会社（koromo.io）。※本番組はAI音声（音声合成）による解説です。</description>
     <itunes:subtitle>海外の一次情報から、仕事に使えるAI実務を8分で整理</itunes:subtitle>
@@ -31,6 +31,65 @@
     </itunes:category>
     <itunes:category text="Technology"/>
     <podcast:locked>no</podcast:locked>
+    <item>
+      <title>AIチャットボット誤回答と離脱対策｜再訪27%・ROI 4%を超えるサポート3設計</title>
+      <itunes:title>AIチャットボット誤回答と離脱対策｜再訪27%・ROI 4%を超えるサポート3設計</itunes:title>
+      <description>AIチャットボットを導入しても、なぜ顧客に使われず誤回答で信頼を失ってしまうのか。Gartner 2026年9月調査（顧客3,566名・実利用7%・失敗後の再訪27%）、Gartner 2026年11月調査（責任者275名・期待通りのROI達成4%）、カナダBC州審判所の「Moffatt v. Air Canada」裁定（誤案内で計812.02カナダドル支払い命令）、Sierra Researchの「τ-bench」「τ²-Bench」（8回連続成功率25%未満・通信サポート1回成功率34%）を一次情報から整理し、専任のサポート担当がいない会社が明日から実践できる「誤回答と離脱を防ぐ3設計」を約11分で解説します。
+
+※本番組は、衣株式会社が集めた一次情報をもとに、AI音声（音声合成）による2人対談形式で分かりやすく解説する音声コンテンツです。
+
+■ チャプター（目次）
+00:00 なぜAIチャットボットは顧客に使われず離脱されるのか
+01:22 ガートナー2026年調査「実利用7%・再訪27%・ROI 4%」の現実
+03:25 エア・カナダ裁定とタウ・ベンチが示す「誤回答とルール逸脱」の壁
+07:04 海外データと判例を鵜呑みにしない3つの確認ポイント
+08:34 専任担当がいない会社が守るAIサポート3設計
+
+■ 関連リンク
+・入れた知識の範囲でAIが出典つきで答え、判断が要る相談はSlackへ引き継ぐ問い合わせ窓口「Banso」（14日間無料試用・カード登録不要・AI 50件まで・スタンダードの範囲）：https://banso.koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep05-banso-chatbot-trust-design
+・自社の業務への AI 組み込み・開発のご相談（衣株式会社 / koromo）：https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep05-banso-chatbot-trust-design
+
+■ 主な一次出典（確認日：2026-12-17）
+・Gartner 公式プレスリリース（2026年9月2日・B2B/B2C顧客3,566名調査・利用意向49%・実利用7%・失敗後の再訪27%）：https://www.gartner.com/en/newsroom/press-releases/2026-09-02-gartner-finds-only-27-percent-of-customers-would-try-a-chatbot-again-after-a-negative-experience
+・Gartner 公式プレスリリース（2026年11月4日・カスタマーサービス責任者275名調査・期待通りのROI達成4%）：https://www.gartner.com/en/newsroom/press-releases/2026-11-04-gartner-survey-reveals-just-4-percent-of-customer-service-leaders-have-achieved-the-expected-roi-of-their-ai-initiatives
+・カナダBC州民事紛争解決審判所（BCCRT）裁定「Moffatt v. Air Canada, 2024 BCCRT 149」（2024年2月14日・計812.02カナダドル支払い命令・CanLII記録）：https://www.canlii.org/en/bc/bccrt/doc/2024/2024bccrt149/2024bccrt149.html
+・Sierra Research「τ-bench」（arXiv:2406.12045・2024年6月17日・GPT-4o成功率50%未満・pass^8小売25%未満・失敗内訳）：https://arxiv.org/abs/2406.12045
+・Sierra Research「τ²-Bench」（arXiv:2506.07982・2025年6月9日・通信サポート領域GPT-4.1のpass^1 34%）：https://arxiv.org/abs/2506.07982
+
+運営：衣株式会社（https://koromo.io/）</description>
+      <itunes:summary>AIチャットボットを導入しても、なぜ顧客に使われず誤回答で信頼を失ってしまうのか。Gartner 2026年9月調査（顧客3,566名・実利用7%・失敗後の再訪27%）、Gartner 2026年11月調査（責任者275名・期待通りのROI達成4%）、カナダBC州審判所の「Moffatt v. Air Canada」裁定（誤案内で計812.02カナダドル支払い命令）、Sierra Researchの「τ-bench」「τ²-Bench」（8回連続成功率25%未満・通信サポート1回成功率34%）を一次情報から整理し、専任のサポート担当がいない会社が明日から実践できる「誤回答と離脱を防ぐ3設計」を約11分で解説します。
+
+※本番組は、衣株式会社が集めた一次情報をもとに、AI音声（音声合成）による2人対談形式で分かりやすく解説する音声コンテンツです。
+
+■ チャプター（目次）
+00:00 なぜAIチャットボットは顧客に使われず離脱されるのか
+01:22 ガートナー2026年調査「実利用7%・再訪27%・ROI 4%」の現実
+03:25 エア・カナダ裁定とタウ・ベンチが示す「誤回答とルール逸脱」の壁
+07:04 海外データと判例を鵜呑みにしない3つの確認ポイント
+08:34 専任担当がいない会社が守るAIサポート3設計
+
+■ 関連リンク
+・入れた知識の範囲でAIが出典つきで答え、判断が要る相談はSlackへ引き継ぐ問い合わせ窓口「Banso」（14日間無料試用・カード登録不要・AI 50件まで・スタンダードの範囲）：https://banso.koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep05-banso-chatbot-trust-design
+・自社の業務への AI 組み込み・開発のご相談（衣株式会社 / koromo）：https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep05-banso-chatbot-trust-design
+
+■ 主な一次出典（確認日：2026-12-17）
+・Gartner 公式プレスリリース（2026年9月2日・B2B/B2C顧客3,566名調査・利用意向49%・実利用7%・失敗後の再訪27%）：https://www.gartner.com/en/newsroom/press-releases/2026-09-02-gartner-finds-only-27-percent-of-customers-would-try-a-chatbot-again-after-a-negative-experience
+・Gartner 公式プレスリリース（2026年11月4日・カスタマーサービス責任者275名調査・期待通りのROI達成4%）：https://www.gartner.com/en/newsroom/press-releases/2026-11-04-gartner-survey-reveals-just-4-percent-of-customer-service-leaders-have-achieved-the-expected-roi-of-their-ai-initiatives
+・カナダBC州民事紛争解決審判所（BCCRT）裁定「Moffatt v. Air Canada, 2024 BCCRT 149」（2024年2月14日・計812.02カナダドル支払い命令・CanLII記録）：https://www.canlii.org/en/bc/bccrt/doc/2024/2024bccrt149/2024bccrt149.html
+・Sierra Research「τ-bench」（arXiv:2406.12045・2024年6月17日・GPT-4o成功率50%未満・pass^8小売25%未満・失敗内訳）：https://arxiv.org/abs/2406.12045
+・Sierra Research「τ²-Bench」（arXiv:2506.07982・2025年6月9日・通信サポート領域GPT-4.1のpass^1 34%）：https://arxiv.org/abs/2506.07982
+
+運営：衣株式会社（https://koromo.io/）</itunes:summary>
+      <link>https://youtu.be/m3KnTbJnV3w</link>
+      <guid isPermaLink="false">koromo-podcast-ep05-banso-chatbot-trust-design</guid>
+      <pubDate>Thu, 17 Dec 2026 05:15:25 +0000</pubDate>
+      <enclosure url="https://github.com/MotokiKasaharaBansuke/koromo-podcast/releases/download/ep05/ep05-banso-chatbot-trust-design.m4a" length="16946007" type="audio/x-m4a"/>
+      <itunes:duration>11:11</itunes:duration>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>衣株式会社（koromo）</itunes:author>
+    </item>
     <item>
       <title>AI開発・AI導入の罠｜「20%速い錯覚」と40%中止を超える、手戻りしない3設計</title>
       <itunes:title>AI開発・AI導入の罠｜「20%速い錯覚」と40%中止を超える、手戻りしない3設計</itunes:title>
