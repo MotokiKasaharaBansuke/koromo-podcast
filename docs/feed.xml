@@ -8,7 +8,7 @@
     <link>https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=show</link>
     <language>ja</language>
     <copyright>© 衣株式会社（koromo）</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 05:15:25 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:19:41 +0000</lastBuildDate>
     <atom:link href="https://motokikasaharabansuke.github.io/koromo-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>海外の一次報道・公式仕様・実測データから、数人〜数十人規模の会社や現場チームが明日から使えるAIサポート・CRM・SEO・AI開発の実務設計を、毎日約8分の2人対談で整理します。運営：衣株式会社（koromo.io）。※本番組はAI音声（音声合成）による解説です。</description>
     <itunes:subtitle>海外の一次情報から、仕事に使えるAI実務を8分で整理</itunes:subtitle>
@@ -31,6 +31,65 @@
     </itunes:category>
     <itunes:category text="Technology"/>
     <podcast:locked>no</podcast:locked>
+    <item>
+      <title>CRM導入・AI営業の落とし穴｜71%が誤出力、営業時間40%の壁を超える台帳3設計</title>
+      <itunes:title>CRM導入・AI営業の落とし穴｜71%が誤出力、営業時間40%の壁を超える台帳3設計</itunes:title>
+      <description>CRM（顧客管理）にAIを組み込んでも、なぜ現場で誤判断や放置が起きるのか。Validity 2026年8月調査（世界5カ国マーケター500名・AI対応データ準備完了21.3%・誤出力71.4%・直接売上損失62%・経営層78%とVP層92%が誤提案で行動）、Salesforce 第7版「State of Sales」（22カ国4,050名・本来の営業時間40%・併用ツール平均8種・51%が分断でAI停滞）、Gartner公式予測（データ管理体制なし・不明63%・AI対応データ欠如案件の60%断念）を一次情報から整理し、専任の情報システム担当がいない会社が明日から実践できる「汚れない顧客台帳3設計」を約12分で解説します。
+
+※本番組は、衣株式会社が集めた一次情報をもとに、AI音声（音声合成）による2人対談形式で分かりやすく解説する音声コンテンツです。
+
+■ チャプター（目次）
+00:00 なぜCRMにAIを載せると7割超で誤出力が起きるのか
+01:31 Validity 2026年調査「準備完了21%・誤出力71%」の衝撃
+04:53 Salesforce 4,050名調査「営業時間40%・ツール平均8種」の構造
+07:47 海外の大企業データ調査をそのまま鵜呑みにしない3つの視点
+09:18 専任担当がいない会社が守る「汚れない顧客台帳」3設計
+
+■ 関連リンク
+・フォーム送信・新規登録・契約・見たページが1人の時系列に自動でまとまるAIに頼める顧客管理「musubi」（7日間無料試用・カード登録不要・メンバー3人・AI 50回・メール100通まで・月額2,980円税込みから）：https://musubi.koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep06-musubi-crm-ai-data-design
+・自社の業務への AI 組み込み・開発のご相談（衣株式会社 / koromo）：https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep06-musubi-crm-ai-data-design
+
+■ 主な一次出典（確認日：2026-12-18）
+・Validity 公式プレスリリース（PR Newswire・2026年8月25日・「The State of CRM Data Management in 2026」世界500名調査）：https://www.prnewswire.com/news-releases/validity-releases-state-of-crm-data-management-in-2026-report-revealing-marketers-trust-in-their-data-hasnt-caught-up-with-their-ai-goals-302858962.html
+・Validity 公式調査ハブ（State of CRM Data 2026 詳細値・準備完了21.3%・誤出力71.4%・経営層77.8%）：https://www.validity.com/resource-center/hubs/state-of-crm-data/
+・Salesforce 公式発表（2026年2月3日・第7版「State of Sales」世界22カ国4,050名調査・営業時間40%・分断51%・高成果チーム79%）：https://www.salesforce.com/news/stories/state-of-sales-report-announcement-2026/
+・Salesforce 中小企業向け公式解説（2026年5月6日・併用ツール平均8種・統合基盤1.3倍）：https://www.salesforce.com/blog/small-business/state-of-sales-takeaways-for-smbs/
+・Gartner 公式プレスリリース（2025年2月26日・AI向けデータ管理体制なし/不明63%・AI対応データ欠如案件60%断念予測）：https://www.gartner.com/en/newsroom/press-releases/2025-02-26-lack-of-ai-ready-data-puts-ai-projects-at-risk
+
+運営：衣株式会社（https://koromo.io/）</description>
+      <itunes:summary>CRM（顧客管理）にAIを組み込んでも、なぜ現場で誤判断や放置が起きるのか。Validity 2026年8月調査（世界5カ国マーケター500名・AI対応データ準備完了21.3%・誤出力71.4%・直接売上損失62%・経営層78%とVP層92%が誤提案で行動）、Salesforce 第7版「State of Sales」（22カ国4,050名・本来の営業時間40%・併用ツール平均8種・51%が分断でAI停滞）、Gartner公式予測（データ管理体制なし・不明63%・AI対応データ欠如案件の60%断念）を一次情報から整理し、専任の情報システム担当がいない会社が明日から実践できる「汚れない顧客台帳3設計」を約12分で解説します。
+
+※本番組は、衣株式会社が集めた一次情報をもとに、AI音声（音声合成）による2人対談形式で分かりやすく解説する音声コンテンツです。
+
+■ チャプター（目次）
+00:00 なぜCRMにAIを載せると7割超で誤出力が起きるのか
+01:31 Validity 2026年調査「準備完了21%・誤出力71%」の衝撃
+04:53 Salesforce 4,050名調査「営業時間40%・ツール平均8種」の構造
+07:47 海外の大企業データ調査をそのまま鵜呑みにしない3つの視点
+09:18 専任担当がいない会社が守る「汚れない顧客台帳」3設計
+
+■ 関連リンク
+・フォーム送信・新規登録・契約・見たページが1人の時系列に自動でまとまるAIに頼める顧客管理「musubi」（7日間無料試用・カード登録不要・メンバー3人・AI 50回・メール100通まで・月額2,980円税込みから）：https://musubi.koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep06-musubi-crm-ai-data-design
+・自社の業務への AI 組み込み・開発のご相談（衣株式会社 / koromo）：https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep06-musubi-crm-ai-data-design
+
+■ 主な一次出典（確認日：2026-12-18）
+・Validity 公式プレスリリース（PR Newswire・2026年8月25日・「The State of CRM Data Management in 2026」世界500名調査）：https://www.prnewswire.com/news-releases/validity-releases-state-of-crm-data-management-in-2026-report-revealing-marketers-trust-in-their-data-hasnt-caught-up-with-their-ai-goals-302858962.html
+・Validity 公式調査ハブ（State of CRM Data 2026 詳細値・準備完了21.3%・誤出力71.4%・経営層77.8%）：https://www.validity.com/resource-center/hubs/state-of-crm-data/
+・Salesforce 公式発表（2026年2月3日・第7版「State of Sales」世界22カ国4,050名調査・営業時間40%・分断51%・高成果チーム79%）：https://www.salesforce.com/news/stories/state-of-sales-report-announcement-2026/
+・Salesforce 中小企業向け公式解説（2026年5月6日・併用ツール平均8種・統合基盤1.3倍）：https://www.salesforce.com/blog/small-business/state-of-sales-takeaways-for-smbs/
+・Gartner 公式プレスリリース（2025年2月26日・AI向けデータ管理体制なし/不明63%・AI対応データ欠如案件60%断念予測）：https://www.gartner.com/en/newsroom/press-releases/2025-02-26-lack-of-ai-ready-data-puts-ai-projects-at-risk
+
+運営：衣株式会社（https://koromo.io/）</itunes:summary>
+      <link>https://youtu.be/po7Cam5ksoQ</link>
+      <guid isPermaLink="false">koromo-podcast-ep06-musubi-crm-ai-data-design</guid>
+      <pubDate>Fri, 18 Dec 2026 05:19:41 +0000</pubDate>
+      <enclosure url="https://github.com/MotokiKasaharaBansuke/koromo-podcast/releases/download/ep06/ep06-musubi-crm-ai-data-design.m4a" length="18884316" type="audio/x-m4a"/>
+      <itunes:duration>12:27</itunes:duration>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>衣株式会社（koromo）</itunes:author>
+    </item>
     <item>
       <title>AIチャットボット誤回答と離脱対策｜再訪27%・ROI 4%を超えるサポート3設計</title>
       <itunes:title>AIチャットボット誤回答と離脱対策｜再訪27%・ROI 4%を超えるサポート3設計</itunes:title>
