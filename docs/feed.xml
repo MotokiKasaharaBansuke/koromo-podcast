@@ -8,7 +8,7 @@
     <link>https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=show</link>
     <language>ja</language>
     <copyright>© 衣株式会社（koromo）</copyright>
-    <lastBuildDate>Fri, 18 Dec 2026 05:19:41 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 05:14:24 +0000</lastBuildDate>
     <atom:link href="https://motokikasaharabansuke.github.io/koromo-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>海外の一次報道・公式仕様・実測データから、数人〜数十人規模の会社や現場チームが明日から使えるAIサポート・CRM・SEO・AI開発の実務設計を、毎日約8分の2人対談で整理します。運営：衣株式会社（koromo.io）。※本番組はAI音声（音声合成）による解説です。</description>
     <itunes:subtitle>海外の一次情報から、仕事に使えるAI実務を8分で整理</itunes:subtitle>
@@ -31,6 +31,65 @@
     </itunes:category>
     <itunes:category text="Technology"/>
     <podcast:locked>no</podcast:locked>
+    <item>
+      <title>LP改善・フォーム離脱対策｜0.1秒で遷移+21.6%と入力欄の罠を超えるCVR3設計</title>
+      <itunes:title>LP改善・フォーム離脱対策｜0.1秒で遷移+21.6%と入力欄の罠を超えるCVR3設計</itunes:title>
+      <description>LP（ランディングページ）や問い合わせフォームへの集客は増えているのに、なぜ申し込みにつながらないのか。Nielsen Norman Group の視線追跡調査（120名・13万回超の視線停留・冒頭2画面に閲覧時間74%集中）、Google×Deloitte×fifty-five 共同実測「Milliseconds Make Millions」（37サイト・3,000万セッション超・0.1秒改善でリード獲得フォーム遷移+21.6%）、Baymard Institute の大規模フォーム・離脱調査（2026年10月更新・50調査平均離脱率70.22%・入力複雑さで離脱17%・名前2欄で42%が入力ミス・UX改善で最大35.26%向上余地）を一次情報から整理し、専任担当がいない会社でも今日から直せる「LP・フォーム3設計」を約12分で解説します。
+
+※本番組は、衣株式会社が集めた一次情報をもとに、AI音声（音声合成）による2人対談形式で分かりやすく解説する音声コンテンツです。
+
+■ チャプター（目次）
+00:00 なぜ広告やSEOで人を呼んでもLPで申し込まれないのか
+01:35 冒頭2画面に閲覧74%・0.1秒改善でフォーム遷移+21.6%
+04:31 離脱17%と名前2欄42%ミス――Baymardが暴く入力摩擦
+07:40 海外のEC・大手調査を自社LPに当てはめる前の3つの確認
+09:21 専任担当がいなくても今日から直せるLP・フォーム3設計
+
+■ 関連リンク
+・フォーム付きLPもサイトもひとつの画面で作って測れる「のぼり / Nobori」（Freeプラン無料・サイト1つ・月間訪問1万・フォーム回答月100件まで・節ごとの到達率とクリックヒートマップ・軽量計測モード・設問分岐つき、Standard月額2,750円税込みからA/Bテスト・AI自動改善）：https://nobori.koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep07-nobori-lp-form-cvr-design
+・自社の集客導線・業務への AI 組み込み・開発のご相談（衣株式会社 / koromo）：https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep07-nobori-lp-form-cvr-design
+
+■ 主な一次出典（確認日：2026-12-19）
+・Nielsen Norman Group「Scrolling and Attention」（120名・13万回超の視線停留・ファーストビュー57%・冒頭2画面74%）：https://www.nngroup.com/articles/scrolling-and-attention/
+・Nielsen Norman Group「How Long Do Users Stay on Web Pages?」（10〜20秒での離脱判断・最初の10秒の価値提案）：https://www.nngroup.com/articles/how-long-do-users-stay-on-web-pages/
+・Google web.dev / Deloitte / fifty-five「Milliseconds make millions」（欧米37ブランド・3,000万セッション超・0.1秒改善でリード獲得フォーム遷移+21.6%・小売消費額+9.2%・旅行予約率+10%）：https://web.dev/case-studies/milliseconds-make-millions
+・Baymard Institute「Cart Abandonment Rate: 50 Statistics (2026)」（2026年10月28日更新・50調査平均離脱率70.22%・手続き複雑17%・UX改善余地35.26%）：https://baymard.com/blog/cart-abandonment-rate
+・Baymard Institute「Checkout Optimization: 5 Ways to Minimize Form Fields in Checkout」（2024年6月26日公開・平均5.1ステップ・11.3項目→8項目・名前2欄で42%ミス・住所2行目で30%停止）：https://baymard.com/research-articles/checkout-flow-average-form-fields
+
+運営：衣株式会社（https://koromo.io/）</description>
+      <itunes:summary>LP（ランディングページ）や問い合わせフォームへの集客は増えているのに、なぜ申し込みにつながらないのか。Nielsen Norman Group の視線追跡調査（120名・13万回超の視線停留・冒頭2画面に閲覧時間74%集中）、Google×Deloitte×fifty-five 共同実測「Milliseconds Make Millions」（37サイト・3,000万セッション超・0.1秒改善でリード獲得フォーム遷移+21.6%）、Baymard Institute の大規模フォーム・離脱調査（2026年10月更新・50調査平均離脱率70.22%・入力複雑さで離脱17%・名前2欄で42%が入力ミス・UX改善で最大35.26%向上余地）を一次情報から整理し、専任担当がいない会社でも今日から直せる「LP・フォーム3設計」を約12分で解説します。
+
+※本番組は、衣株式会社が集めた一次情報をもとに、AI音声（音声合成）による2人対談形式で分かりやすく解説する音声コンテンツです。
+
+■ チャプター（目次）
+00:00 なぜ広告やSEOで人を呼んでもLPで申し込まれないのか
+01:35 冒頭2画面に閲覧74%・0.1秒改善でフォーム遷移+21.6%
+04:31 離脱17%と名前2欄42%ミス――Baymardが暴く入力摩擦
+07:40 海外のEC・大手調査を自社LPに当てはめる前の3つの確認
+09:21 専任担当がいなくても今日から直せるLP・フォーム3設計
+
+■ 関連リンク
+・フォーム付きLPもサイトもひとつの画面で作って測れる「のぼり / Nobori」（Freeプラン無料・サイト1つ・月間訪問1万・フォーム回答月100件まで・節ごとの到達率とクリックヒートマップ・軽量計測モード・設問分岐つき、Standard月額2,750円税込みからA/Bテスト・AI自動改善）：https://nobori.koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep07-nobori-lp-form-cvr-design
+・自社の集客導線・業務への AI 組み込み・開発のご相談（衣株式会社 / koromo）：https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep07-nobori-lp-form-cvr-design
+
+■ 主な一次出典（確認日：2026-12-19）
+・Nielsen Norman Group「Scrolling and Attention」（120名・13万回超の視線停留・ファーストビュー57%・冒頭2画面74%）：https://www.nngroup.com/articles/scrolling-and-attention/
+・Nielsen Norman Group「How Long Do Users Stay on Web Pages?」（10〜20秒での離脱判断・最初の10秒の価値提案）：https://www.nngroup.com/articles/how-long-do-users-stay-on-web-pages/
+・Google web.dev / Deloitte / fifty-five「Milliseconds make millions」（欧米37ブランド・3,000万セッション超・0.1秒改善でリード獲得フォーム遷移+21.6%・小売消費額+9.2%・旅行予約率+10%）：https://web.dev/case-studies/milliseconds-make-millions
+・Baymard Institute「Cart Abandonment Rate: 50 Statistics (2026)」（2026年10月28日更新・50調査平均離脱率70.22%・手続き複雑17%・UX改善余地35.26%）：https://baymard.com/blog/cart-abandonment-rate
+・Baymard Institute「Checkout Optimization: 5 Ways to Minimize Form Fields in Checkout」（2024年6月26日公開・平均5.1ステップ・11.3項目→8項目・名前2欄で42%ミス・住所2行目で30%停止）：https://baymard.com/research-articles/checkout-flow-average-form-fields
+
+運営：衣株式会社（https://koromo.io/）</itunes:summary>
+      <link>https://youtu.be/230IOV8ZwwE</link>
+      <guid isPermaLink="false">koromo-podcast-ep07-nobori-lp-form-cvr-design</guid>
+      <pubDate>Sat, 19 Dec 2026 05:14:24 +0000</pubDate>
+      <enclosure url="https://github.com/MotokiKasaharaBansuke/koromo-podcast/releases/download/ep07/ep07-nobori-lp-form-cvr-design.m4a" length="17633056" type="audio/x-m4a"/>
+      <itunes:duration>11:38</itunes:duration>
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>衣株式会社（koromo）</itunes:author>
+    </item>
     <item>
       <title>CRM導入・AI営業の落とし穴｜71%が誤出力、営業時間40%の壁を超える台帳3設計</title>
       <itunes:title>CRM導入・AI営業の落とし穴｜71%が誤出力、営業時間40%の壁を超える台帳3設計</itunes:title>
