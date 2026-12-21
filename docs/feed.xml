@@ -8,7 +8,7 @@
     <link>https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=show</link>
     <language>ja</language>
     <copyright>© 衣株式会社（koromo）</copyright>
-    <lastBuildDate>Sun, 20 Dec 2026 05:18:54 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:12:49 +0000</lastBuildDate>
     <atom:link href="https://motokikasaharabansuke.github.io/koromo-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>海外の一次報道・公式仕様・実測データから、数人〜数十人規模の会社や現場チームが明日から使えるAIサポート・CRM・SEO・AI開発の実務設計を、毎日約8分の2人対談で整理します。運営：衣株式会社（koromo.io）。※本番組はAI音声（音声合成）による解説です。</description>
     <itunes:subtitle>海外の一次情報から、仕事に使えるAI実務を8分で整理</itunes:subtitle>
@@ -31,6 +31,61 @@
     </itunes:category>
     <itunes:category text="Technology"/>
     <podcast:locked>no</podcast:locked>
+    <item>
+      <title>AIサポート定着の壁｜導入82%でも成熟10%、説明やり直し74%を超える運用3設計</title>
+      <itunes:title>AIサポート定着の壁｜導入82%でも成熟10%、説明やり直し74%を超える運用3設計</itunes:title>
+      <description>AIサポートや問い合わせ自動化を導入しても、なぜ9割のチームが成果止まりで顧客の不満を招くのか。Intercom 2026年調査（世界2,400名超・AI投資82%でも成熟運用は10%・成熟層は指標改善87%）、Zendesk 2026年版CXトレンド調査（22カ国1万1,000名超・説明やり直し不満74%・途中引き継ぎ希望81%・AI判断の説明要求95%・1回の未解決で顧客喪失85%）、Salesforce 2026年5月調査（世界3,075名・AIエージェント1.7倍の66%・現場運用者の72%がデータ準備不足を障壁視 vs 管理職59%・提供側の信頼認識65% vs Metrigy消費者信頼44%）を一次情報から整理し、専任のサポート担当がいなくても明日から直せる「AIサポート定着3設計」を約9分で解説します。
+
+※本番組は、衣株式会社が集めた一次情報をもとに、AI音声（音声合成）による2人対談形式で分かりやすく解説する音声コンテンツです。
+
+■ チャプター（目次）
+00:00 AIサポートを導入した9割が成果止まりで詰まる理由
+01:06 インターコム「成熟10%」とゼンデスク「説明やり直し74%」
+03:43 セールスフォース調査「現場72%の壁」と「信頼21ポイント差」
+05:17 ベンダー調査を自社の現場に当てはめる前の3つの確認
+06:38 専任担当がいなくても明日から直せる運用3設計
+
+■ 関連リンク
+・チャット・メール・フォーム・LINEをひとつの受信箱で受け、入れた知識の範囲でAIが出典つきで一次返信・判断が要る相談は要約つきでSlackへ引き継ぐ問い合わせ窓口「Banso（バンソウ）」（14日間無料試用・カード登録不要・AI 50件まで・スタンダードの範囲・試用終了後は自動課金なし）：https://banso.koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep09-banso-ai-support-maturity
+・自社の業務への AI 組み込み・開発のご相談（衣株式会社 / koromo）：https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep09-banso-ai-support-maturity
+
+■ 主な一次出典（確認日：2026-12-21）
+・Intercom 公式ブログ「The AI deployment gap is widening, don't get left behind（2026 Customer Service Transformation Report）」（2026年1月28日公開・世界2,400名超調査・2025年投資82%/2026年予定87%・成熟運用10%・指標改善全体62% vs 成熟87%・品質一貫性向上43%・顧客体験最優先28%→58%）：https://www.intercom.com/blog/customer-service-transformation-report-2026
+・Zendesk 公式ニュースルーム「AI Ushers In Era of Contextual Intelligence, Redefining Customer Experience in 2026」（2025年11月18日発表・世界22カ国1万1,000名超調査・途中引き継ぎ希望81%・説明やり直し不満74%・1回の未解決で顧客喪失85%・返信速度と正確さが購入影響86%・AI判断の明確な説明要求95%・判断根拠制御 高成熟98% vs 低成熟40%）：https://www.zendesk.com/newsroom/articles/ai-ushers-in-era-of-contextual-intelligence-redefining-customer-experience-in-2026/
+・Salesforce 公式発表「New Research: AI Service Agents Improve Customer Satisfaction（State of Service: AI Agents Edition）」（2026年5月20日発表・2026年3月〜4月実施・世界3,075名調査・導入率39%→66%の1.7倍・60日以内に価値70%・データ準備不足が障壁 運用担当72% vs リーダー59%・提供側の顧客信頼認識65% vs 引用Metrigy消費者信頼44%）：https://www.salesforce.com/news/stories/ai-service-agents-improve-customer-satisfaction/
+
+運営：衣株式会社（https://koromo.io/）</description>
+      <itunes:summary>AIサポートや問い合わせ自動化を導入しても、なぜ9割のチームが成果止まりで顧客の不満を招くのか。Intercom 2026年調査（世界2,400名超・AI投資82%でも成熟運用は10%・成熟層は指標改善87%）、Zendesk 2026年版CXトレンド調査（22カ国1万1,000名超・説明やり直し不満74%・途中引き継ぎ希望81%・AI判断の説明要求95%・1回の未解決で顧客喪失85%）、Salesforce 2026年5月調査（世界3,075名・AIエージェント1.7倍の66%・現場運用者の72%がデータ準備不足を障壁視 vs 管理職59%・提供側の信頼認識65% vs Metrigy消費者信頼44%）を一次情報から整理し、専任のサポート担当がいなくても明日から直せる「AIサポート定着3設計」を約9分で解説します。
+
+※本番組は、衣株式会社が集めた一次情報をもとに、AI音声（音声合成）による2人対談形式で分かりやすく解説する音声コンテンツです。
+
+■ チャプター（目次）
+00:00 AIサポートを導入した9割が成果止まりで詰まる理由
+01:06 インターコム「成熟10%」とゼンデスク「説明やり直し74%」
+03:43 セールスフォース調査「現場72%の壁」と「信頼21ポイント差」
+05:17 ベンダー調査を自社の現場に当てはめる前の3つの確認
+06:38 専任担当がいなくても明日から直せる運用3設計
+
+■ 関連リンク
+・チャット・メール・フォーム・LINEをひとつの受信箱で受け、入れた知識の範囲でAIが出典つきで一次返信・判断が要る相談は要約つきでSlackへ引き継ぐ問い合わせ窓口「Banso（バンソウ）」（14日間無料試用・カード登録不要・AI 50件まで・スタンダードの範囲・試用終了後は自動課金なし）：https://banso.koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep09-banso-ai-support-maturity
+・自社の業務への AI 組み込み・開発のご相談（衣株式会社 / koromo）：https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep09-banso-ai-support-maturity
+
+■ 主な一次出典（確認日：2026-12-21）
+・Intercom 公式ブログ「The AI deployment gap is widening, don't get left behind（2026 Customer Service Transformation Report）」（2026年1月28日公開・世界2,400名超調査・2025年投資82%/2026年予定87%・成熟運用10%・指標改善全体62% vs 成熟87%・品質一貫性向上43%・顧客体験最優先28%→58%）：https://www.intercom.com/blog/customer-service-transformation-report-2026
+・Zendesk 公式ニュースルーム「AI Ushers In Era of Contextual Intelligence, Redefining Customer Experience in 2026」（2025年11月18日発表・世界22カ国1万1,000名超調査・途中引き継ぎ希望81%・説明やり直し不満74%・1回の未解決で顧客喪失85%・返信速度と正確さが購入影響86%・AI判断の明確な説明要求95%・判断根拠制御 高成熟98% vs 低成熟40%）：https://www.zendesk.com/newsroom/articles/ai-ushers-in-era-of-contextual-intelligence-redefining-customer-experience-in-2026/
+・Salesforce 公式発表「New Research: AI Service Agents Improve Customer Satisfaction（State of Service: AI Agents Edition）」（2026年5月20日発表・2026年3月〜4月実施・世界3,075名調査・導入率39%→66%の1.7倍・60日以内に価値70%・データ準備不足が障壁 運用担当72% vs リーダー59%・提供側の顧客信頼認識65% vs 引用Metrigy消費者信頼44%）：https://www.salesforce.com/news/stories/ai-service-agents-improve-customer-satisfaction/
+
+運営：衣株式会社（https://koromo.io/）</itunes:summary>
+      <link>https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=show</link>
+      <guid isPermaLink="false">koromo-podcast-ep09-banso-ai-support-maturity</guid>
+      <pubDate>Mon, 21 Dec 2026 05:12:49 +0000</pubDate>
+      <enclosure url="https://github.com/MotokiKasaharaBansuke/koromo-podcast/releases/download/ep09/ep09-banso-ai-support-maturity.m4a" length="13720684" type="audio/x-m4a"/>
+      <itunes:duration>09:10</itunes:duration>
+      <itunes:episode>9</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>衣株式会社（koromo）</itunes:author>
+    </item>
     <item>
       <title>商談の停滞と失注を防ぐ｜AI検討89%長期化と社内対立74%を超える提案合意3設計</title>
       <itunes:title>商談の停滞と失注を防ぐ｜AI検討89%長期化と社内対立74%を超える提案合意3設計</itunes:title>
