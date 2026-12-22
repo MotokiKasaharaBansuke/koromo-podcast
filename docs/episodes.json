@@ -142,5 +142,21 @@
     "file_bytes": 13720684,
     "pub_date": "2026-12-21T14:12:49+09:00",
     "bgm": ""
+  },
+  {
+    "episode_number": 10,
+    "theme_index": 1,
+    "date": "2026-12-22",
+    "slug": "musubi-dark-traffic-attribution",
+    "guid": "koromo-podcast-ep10-musubi-dark-traffic-attribution",
+    "title": "AI時代の集客計測と流入分析｜GA4で5件に1件が不明・売上48%の盲点を超える3設計",
+    "description": "AI時代の集客計測と流入分析で、なぜ「直接流入」ばかり増えて効いている施策が見えなくなるのか。SparkToro×Really Good Data の最新実測（2026年12月・22媒体検証・GA4で21.3%が直接/不明・SlackとClaudeは0%）、Dreamdata 2026年レポート（6,600万超セッション・平均購買272日・営業前220日・88接点）、HockeyStack Labs の8,500件超分析（従来計測では83%が直接/検索扱いだが実際はダークソーシャルが売上の48.4%・一方自己申告者の9割超が直前に広告閲覧という記憶バイアス）を一次情報から整理し、専任の分析担当がいない会社でも今日から直せる「AI時代の集客計測3設計」を約13分で解説します。\n\n※本番組は、衣株式会社が集めた一次情報をもとに、AI音声（音声合成）による2人対談形式で分かりやすく解説する音声コンテンツです。\n\n■ チャプター（目次）\n00:00 GA4の「直接流入」が増え続ける本当の理由\n01:17 スパークトロ検証「Claude 0%・不明21%」と272日購買\n05:31 ホッキースタック調査「売上48%がダークソーシャル」と記憶の罠\n08:57 海外の計測データを自社に当てはめる前の3つの確認\n10:29 専任担当がいなくても今日から直せる集客計測3設計\n\n■ 関連リンク\n・フォーム送信・資料請求・新規登録・Stripe契約・見たページ（タグを1行貼り同じブラウザからフォーム送信した人）を1人の顧客の時系列に自動でまとめ、点数は付けず見たページから連絡順を決められるAIに頼める顧客管理「musubi（ムスビ）」（7日間無料試用・カード登録不要・自動課金なし・メンバー3人/右下のAI 50回/メール100通まで ※開封・クリック計測と自社ドメイン送信を除く全機能、有料は月額2,980円税込みから）：https://musubi.koromo.io/?utm_source=podcast&utm_medium=audio&utm_campaign=ep10-musubi-dark-traffic-attribution\n・自社の集客導線・業務への AI 組み込み・開発のご相談（衣株式会社 / koromo）：https://koromo.io/?utm_source=podcast&utm_medium=audio&utm_campaign=ep10-musubi-dark-traffic-attribution\n\n■ 主な一次出典（確認日：2026-12-22）\n・SparkToro & Really Good Data 公式記事「Dark Traffic Study 2026: Google Analytics Missed the Source of 1 in 5 Visits」（2026年12月14日公開・22プラットフォーム・GA4記録1,861セッション中396件/21.3%が直接または不明・Slack 0/31・Claude 0/63・Perplexity 57/62・ChatGPT 78/87・TikTok 84%不明）：https://sparktoro.com/blog/dark-traffic-study-2026-google-analytics-missed-the-source-of-1-in-5-visits/\n・Dreamdata 公式プレスリリース「Dreamdata LinkedIn Ads Benchmarks Report 2026」（PR Newswire・2026年3月10日発表・6,600万超セッション/350万超カスタマージャーニー・平均購買272日・営業前220日/81%・88接点・4チャネル・10関係者）：https://www.prnewswire.com/news-releases/dreamdata-linkedin-ads-benchmarks-report-2026-linkedin-outperforms-all-platforms-delivering-positive-return-on-ad-spend-302709161.html\n・HockeyStack Labs 公式レポート「The State of First-Touch, Last-Touch, Self-Reported Attribution and Revenue」（2025年12月15日公開・B2B SaaS 36社・8,500件超の自己申告と収益分析・従来計測83%が直接/検索/PPC・ダークソーシャル件数36%/売上48.4%・検索売上27.5%・自己申告者の9割超が直前30日にLinkedIn広告100回超閲覧・メール育成ラストタッチ約3倍/売上2.24%）：https://www.hockeystack.com/lab-blog-posts/state-of-revenue\n\n運営：衣株式会社（https://koromo.io/）",
+    "audio_url": "https://github.com/MotokiKasaharaBansuke/koromo-podcast/releases/download/ep10/ep10-musubi-dark-traffic-attribution.m4a",
+    "youtube_url": "",
+    "link": "https://koromo.io/?utm_source=podcast&utm_medium=audio&utm_campaign=show",
+    "duration_s": 799,
+    "file_bytes": 20020356,
+    "pub_date": "2026-12-22T14:22:24+09:00",
+    "bgm": ""
   }
 ]
