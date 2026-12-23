@@ -8,7 +8,7 @@
     <link>https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=show</link>
     <language>ja</language>
     <copyright>© 衣株式会社（koromo）</copyright>
-    <lastBuildDate>Tue, 22 Dec 2026 05:22:24 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:11:32 +0000</lastBuildDate>
     <atom:link href="https://motokikasaharabansuke.github.io/koromo-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>海外の一次報道・公式仕様・実測データから、数人〜数十人規模の会社や現場チームが明日から使えるAIサポート・CRM・SEO・AI開発の実務設計を、毎日約8分の2人対談で整理します。運営：衣株式会社（koromo.io）。※本番組はAI音声（音声合成）による解説です。</description>
     <itunes:subtitle>海外の一次情報から、仕事に使えるAI実務を8分で整理</itunes:subtitle>
@@ -31,6 +31,61 @@
     </itunes:category>
     <itunes:category text="Technology"/>
     <podcast:locked>no</podcast:locked>
+    <item>
+      <title>AI検索・GEO対策の罠｜順位一致1%未満と記事量産の誤解を超える引用3設計</title>
+      <itunes:title>AI検索・GEO対策の罠｜順位一致1%未満と記事量産の誤解を超える引用3設計</itunes:title>
+      <description>AI検索やGEO（AI検索最適化）対策で、なぜ「AI順位計測」や「記事の量産」が遠回りになりやすいのか。SparkToro×Gumshoe.aiの2026年1月調査（600名・2,961回答で同一ブランド一覧の一致1%未満・同一順は0.1%未満、一方複数回の登場率には再現性）、Ahrefsの7万5,000ブランド調査（サイトページ数との相関0.194に対しYouTube言及0.737・Web言及0.66〜0.71、ChatGPTはドメイン評価との相関0.266と最弱）、Seer Interactiveの3,119語・15カ月追跡調査（AIO表示語で自然検索クリック率61%減・AIOなしでも41%減、一方AIO内引用で自然検索+35%・検索広告+91%）を一次情報から整理し、専任のSEO担当がいない会社でも今日から回せる「AI検索・LP3設計」を約11分で解説します。
+
+※本番組は、衣株式会社が集めた一次情報をもとに、AI音声（音声合成）による2人対談形式で分かりやすく解説する音声コンテンツです。
+
+■ チャプター（目次）
+00:00 AI検索対策で遠回りしがちな2つの落とし穴
+01:16 スパークトロ2,961回検証「順位一致は1,000回に1回未満」
+03:32 エイチレフス7.5万社「記事量産0.194」とシア「引用で+35%」
+06:50 海外のAI検索調査を自社に当てはめる前の3つの確認
+08:09 専任担当がいなくても今日から回せるAI検索・LP3設計
+
+■ 関連リンク
+・フォーム付きLPも、お知らせや記事を並べるCMSサイトもひとつの画面で作れ、公開前チェック（最上級表現の根拠確認・リンク切れ等）・節ごとの到達率とクリックヒートマップ・登録不要の無料AI LP診断まで揃う「のぼり / Nobori」（Free月額0円・カード登録不要・サイト1つ・月間訪問1万・フォーム回答月100件まで、CMS・独自ドメイン・手元のAIからの操作はLite月額1,100円税込みから、A/Bテスト・AI自動改善はStandard月額2,750円税込みから）：https://nobori.koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep11-geo-ai-visibility-design
+・自社のWeb集客導線や業務への AI 組み込み・開発のご相談（衣株式会社 / koromo）：https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep11-geo-ai-visibility-design
+
+■ 主な一次出典（確認日：2026-12-23）
+・SparkToro &amp; Gumshoe.ai 公式調査（2026年1月27日公開・約600名・12プロンプト・計2,961回答＋自由記述142件/994回答・同一リスト一致1%未満・同一順0.1%未満・登場率の再現性）：https://sparktoro.com/blog/new-research-ais-are-highly-inconsistent-when-recommending-brands-or-products-marketers-should-take-care-when-tracking-ai-visibility/
+・Ahrefs 公式調査「Top Brand Visibility Factors in ChatGPT, AI Mode, and AI Overviews (75k Brands Studied)」（2025年12月12日公開・DR 40超かつ月間ブランド検索800以上の75,000ブランド分析・YouTube言及相関0.737・Web言及0.66〜0.71・サイトページ数0.194・ChatGPTとDR 0.266）：https://ahrefs.com/blog/ai-brand-visibility-correlations/
+・Seer Interactive 公式調査「AIO Impact on Google CTR: September 2025 Update」（2025年11月4日公開・2024年6月〜2025年9月・42社・情報系3,119語・自然検索2,510万表示/広告110万表示・AIOあり自然検索CTR 61%減/広告68%減・AIOなし自然検索41%減・AIO内引用で自然検索+35%/広告+91%）：https://www.seerinteractive.com/insights/aio-impact-on-google-ctr-september-2025-update
+
+運営：衣株式会社（https://koromo.io/）</description>
+      <itunes:summary>AI検索やGEO（AI検索最適化）対策で、なぜ「AI順位計測」や「記事の量産」が遠回りになりやすいのか。SparkToro×Gumshoe.aiの2026年1月調査（600名・2,961回答で同一ブランド一覧の一致1%未満・同一順は0.1%未満、一方複数回の登場率には再現性）、Ahrefsの7万5,000ブランド調査（サイトページ数との相関0.194に対しYouTube言及0.737・Web言及0.66〜0.71、ChatGPTはドメイン評価との相関0.266と最弱）、Seer Interactiveの3,119語・15カ月追跡調査（AIO表示語で自然検索クリック率61%減・AIOなしでも41%減、一方AIO内引用で自然検索+35%・検索広告+91%）を一次情報から整理し、専任のSEO担当がいない会社でも今日から回せる「AI検索・LP3設計」を約11分で解説します。
+
+※本番組は、衣株式会社が集めた一次情報をもとに、AI音声（音声合成）による2人対談形式で分かりやすく解説する音声コンテンツです。
+
+■ チャプター（目次）
+00:00 AI検索対策で遠回りしがちな2つの落とし穴
+01:16 スパークトロ2,961回検証「順位一致は1,000回に1回未満」
+03:32 エイチレフス7.5万社「記事量産0.194」とシア「引用で+35%」
+06:50 海外のAI検索調査を自社に当てはめる前の3つの確認
+08:09 専任担当がいなくても今日から回せるAI検索・LP3設計
+
+■ 関連リンク
+・フォーム付きLPも、お知らせや記事を並べるCMSサイトもひとつの画面で作れ、公開前チェック（最上級表現の根拠確認・リンク切れ等）・節ごとの到達率とクリックヒートマップ・登録不要の無料AI LP診断まで揃う「のぼり / Nobori」（Free月額0円・カード登録不要・サイト1つ・月間訪問1万・フォーム回答月100件まで、CMS・独自ドメイン・手元のAIからの操作はLite月額1,100円税込みから、A/Bテスト・AI自動改善はStandard月額2,750円税込みから）：https://nobori.koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep11-geo-ai-visibility-design
+・自社のWeb集客導線や業務への AI 組み込み・開発のご相談（衣株式会社 / koromo）：https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep11-geo-ai-visibility-design
+
+■ 主な一次出典（確認日：2026-12-23）
+・SparkToro &amp; Gumshoe.ai 公式調査（2026年1月27日公開・約600名・12プロンプト・計2,961回答＋自由記述142件/994回答・同一リスト一致1%未満・同一順0.1%未満・登場率の再現性）：https://sparktoro.com/blog/new-research-ais-are-highly-inconsistent-when-recommending-brands-or-products-marketers-should-take-care-when-tracking-ai-visibility/
+・Ahrefs 公式調査「Top Brand Visibility Factors in ChatGPT, AI Mode, and AI Overviews (75k Brands Studied)」（2025年12月12日公開・DR 40超かつ月間ブランド検索800以上の75,000ブランド分析・YouTube言及相関0.737・Web言及0.66〜0.71・サイトページ数0.194・ChatGPTとDR 0.266）：https://ahrefs.com/blog/ai-brand-visibility-correlations/
+・Seer Interactive 公式調査「AIO Impact on Google CTR: September 2025 Update」（2025年11月4日公開・2024年6月〜2025年9月・42社・情報系3,119語・自然検索2,510万表示/広告110万表示・AIOあり自然検索CTR 61%減/広告68%減・AIOなし自然検索41%減・AIO内引用で自然検索+35%/広告+91%）：https://www.seerinteractive.com/insights/aio-impact-on-google-ctr-september-2025-update
+
+運営：衣株式会社（https://koromo.io/）</itunes:summary>
+      <link>https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=show</link>
+      <guid isPermaLink="false">koromo-podcast-ep11-geo-ai-visibility-design</guid>
+      <pubDate>Wed, 23 Dec 2026 05:11:32 +0000</pubDate>
+      <enclosure url="https://github.com/MotokiKasaharaBansuke/koromo-podcast/releases/download/ep11/ep11-geo-ai-visibility-design.m4a" length="16661588" type="audio/x-m4a"/>
+      <itunes:duration>11:05</itunes:duration>
+      <itunes:episode>11</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>衣株式会社（koromo）</itunes:author>
+    </item>
     <item>
       <title>AI時代の集客計測と流入分析｜GA4で5件に1件が不明・売上48%の盲点を超える3設計</title>
       <itunes:title>AI時代の集客計測と流入分析｜GA4で5件に1件が不明・売上48%の盲点を超える3設計</itunes:title>
