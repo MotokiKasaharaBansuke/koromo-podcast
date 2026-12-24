@@ -174,5 +174,21 @@
     "file_bytes": 16661588,
     "pub_date": "2026-12-23T14:11:32+09:00",
     "bgm": ""
+  },
+  {
+    "episode_number": 12,
+    "theme_index": 3,
+    "date": "2026-12-24",
+    "slug": "recall-meeting-decisions",
+    "guid": "koromo-podcast-ep12-recall-meeting-decisions",
+    "title": "会議の決定事項が消える対策｜54%が次の一手不明、AI議事録の漏れを防ぐ3設計",
+    "description": "会議の決定事項や宿題が、AI議事録を入れても消えてしまうのはなぜか。原因は「決定が言葉になっていない会議」と「要約の漏れを確かめる手順が無いこと」の2つに分けて直せます。Atlassianの知識労働者5,000人調査（54%が次の一手や担当を曖昧なまま会議を出ることがよくある・62%が目的の書かれていない会議によく出る）、Microsoftの会議要約の実験（57名・AIありは所要時間が26%、要点は15項目中11.06対12.40）、66社7,137名の無作為化実験（利用者のメール時間は週2時間減、Teams会議の時間には有意な変化なし）を一次情報から整理し、専任担当がいない会社でも次の会議から使える「会議記録3設計」を約8分で解説します。\n\n※本番組は、衣株式会社が集めた一次情報をもとに、AI音声（音声合成）による2人対談形式で分かりやすく解説する音声コンテンツです。\n\n■ チャプター（目次）\n00:00 会議のあとに決定と宿題が消えていく理由\n00:54 5千人調査「54%が次の一手や担当を曖昧なまま退出」\n02:11 AI要約は時間が約4分の1、でも要点は少なめ\n04:31 海外の調査を自社に当てはめる前の3つの確認\n05:35 専任担当がいなくても次の会議から使える3設計\n\n■ 関連リンク\n・会議の約束と決まったことをボット不参加・音声非保存でMacに残すAI議事録アプリ「Recall（リコール）」（macOS 26以降・Appleシリコン対応・アカウント登録不要・文字起こしは無料で上限なし／記録の表示と検索は直近30日まで無料）：https://recall.koromo.io/?utm_source=podcast&utm_medium=audio&utm_campaign=ep12-recall-meeting-decisions\n・自社の会議や業務への AI 組み込み・開発のご相談（衣株式会社 / koromo）：https://koromo.io/?utm_source=podcast&utm_medium=audio&utm_campaign=ep12-recall-meeting-decisions\n\n■ 主な一次出典（確認日：2026-12-24）\n・Atlassian「Workplace Woes: Meetings Edition」（4大陸の知識労働者5,000人調査・次の一手や担当が不明確なまま退出54%・目的の記載がない会議62%・次の会議の設定で終わる会議77%）：https://www.atlassian.com/blog/workplace-woes-meetings\n・Microsoft「Early LLM-based Tools for Enterprise Information Workers Likely Provide Meaningful Boosts to Productivity」（2023年・Copilot in Teams Meeting Study・社員57名・要点15項目中11.06対12.40）：https://www.microsoft.com/en-us/research/uploads/prod/2023/12/AI-and-Productivity-Report-First-Edition.pdf\n・Dillon、Jaffe、Immorlica、Stanton「Shifting Work Patterns with Generative AI」（2025年11月13日改訂版・66社7,137名の無作為化実験・メール週2時間減・Teams会議の時間は有意な変化なし）：https://arxiv.org/abs/2504.11436\n※Atlassian と Microsoft はいずれも関連製品の提供元です。57名の実験は2023年当時の道具と台本つきの会議によるもので、現在の製品の精度を示すものではありません。\n\n運営：衣株式会社（https://koromo.io/）",
+    "audio_url": "https://github.com/MotokiKasaharaBansuke/koromo-podcast/releases/download/ep12/ep12-recall-meeting-decisions.m4a",
+    "youtube_url": "",
+    "link": "https://koromo.io/?utm_source=podcast&utm_medium=audio&utm_campaign=show",
+    "duration_s": 470,
+    "file_bytes": 11696390,
+    "pub_date": "2026-12-24T14:20:22+09:00",
+    "bgm": ""
   }
 ]
