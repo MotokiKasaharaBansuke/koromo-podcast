@@ -190,5 +190,21 @@
     "file_bytes": 11696390,
     "pub_date": "2026-12-24T14:20:22+09:00",
     "bgm": ""
+  },
+  {
+    "episode_number": 13,
+    "theme_index": 0,
+    "date": "2026-12-25",
+    "slug": "banso-ai-reply-draft",
+    "guid": "koromo-podcast-ep13-banso-ai-reply-draft",
+    "title": "問い合わせ返信のAI下書き活用｜評価は上がっても再問い合わせは減らない実験に学ぶ3設計",
+    "description": "問い合わせ返信のAI下書きは、誰に効いて、何が良くならないのか。結論は「慣れていない人には大きく効くが、同じ用件の再問い合わせは減るとは限らない」です。業務用ソフト会社の担当者5,172人の分析（1時間の解決件数が平均15%増・スキルが最も低い層は36%増・最も高い層は増えず）、アリババの担当者5,940人の無作為化実験（用件の把握が7.9%短縮・評価は微増・3日以内の再問い合わせは有意な変化なし・評価が最も高かった層は評価が約0.28点低下）、食事宅配会社の138人の実験（返信までの時間が22%短縮）を一次情報から整理し、ほかの仕事と兼ねて返信しているチームが明日から使える「返信支援3設計」を約8分で解説します。\n\n※本番組は、衣株式会社が集めた一次情報をもとに、AI音声（音声合成）による2人対談形式で分かりやすく解説する音声コンテンツです。\n\n■ チャプター（目次）\n00:00 問い合わせ返信のAI下書きは誰に効くのか\n00:54 新人は大きく伸び、上位の人はほぼ変わらない\n02:17 評価は上がっても、再問い合わせは減らなかった\n04:36 海外の実験を自社に当てはめる前の3つの確認\n05:31 兼務のチームが明日から使える返信支援3設計\n\n■ 関連リンク\n・決まった質問には入れた知識の範囲でAIが出典つきで答え、判断が要る相談は人へ引き継ぐ問い合わせ窓口「Banso（バンソウ）」。人が返すときはAIが下書きを作り、送るまでお客様には届きません（14日間無料試用・カード登録不要・AI 50件まで・スタンダードの範囲。試用が終わると、プランに入るまでAIと問い合わせの受付が止まります）：https://banso.koromo.io/?utm_source=podcast&utm_medium=audio&utm_campaign=ep13-banso-ai-reply-draft\n・自社の業務への AI 組み込み・開発のご相談（衣株式会社 / koromo）：https://koromo.io/?utm_source=podcast&utm_medium=audio&utm_campaign=ep13-banso-ai-reply-draft\n\n■ 主な一次出典（確認日：2026-12-25）\n・Brynjolfsson、Li、Raymond「Generative AI at Work」（Quarterly Journal of Economics 140巻2号・2025年・5,172人・平均15%増・最も低いスキル層36%増・上司を求める要望が25%近く減）：https://arxiv.org/abs/2304.11771\n・Ni、Wang、Feng、Lu、Wang、Zhou「Generative AI in Action: Field Experimental Evidence from Alibaba's Customer Service Operations」（2026年11月版・2024年1月23日〜2月19日・入社1年未満の5,940人・約256万件のチャット）：https://arxiv.org/abs/2603.29888\n・Harvard Business School Working Knowledge「When AI Chatbots Help People Act More Human」（Zhang、Narayandas の実験の公式紹介記事・138人・256,934件の会話・返信時間22%短縮）：https://www.library.hbs.edu/working-knowledge/when-ai-chatbots-help-people-be-more-human\n※アリババの数字は「AIを使えるようにした」効果です。著者にはアリババの社員が含まれます。3つ目は論文の本文ではなく大学の紹介記事で確認しました。データは2020年〜2024年初めのもので、現在の製品の効果を示すものではありません。\n\n運営：衣株式会社（https://koromo.io/）",
+    "audio_url": "https://github.com/MotokiKasaharaBansuke/koromo-podcast/releases/download/ep13/ep13-banso-ai-reply-draft.m4a",
+    "youtube_url": "",
+    "link": "https://koromo.io/?utm_source=podcast&utm_medium=audio&utm_campaign=show",
+    "duration_s": 486,
+    "file_bytes": 12080004,
+    "pub_date": "2026-12-25T14:16:01+09:00",
+    "bgm": ""
   }
 ]

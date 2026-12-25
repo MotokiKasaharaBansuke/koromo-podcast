@@ -8,7 +8,7 @@
     <link>https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=show</link>
     <language>ja</language>
     <copyright>© 衣株式会社（koromo）</copyright>
-    <lastBuildDate>Thu, 24 Dec 2026 05:20:22 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 05:16:01 +0000</lastBuildDate>
     <atom:link href="https://motokikasaharabansuke.github.io/koromo-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>海外の一次報道・公式仕様・実測データから、数人〜数十人規模の会社や現場チームが明日から使えるAIサポート・CRM・SEO・AI開発の実務設計を、毎日約8分の2人対談で整理します。運営：衣株式会社（koromo.io）。※本番組はAI音声（音声合成）による解説です。</description>
     <itunes:subtitle>海外の一次情報から、仕事に使えるAI実務を8分で整理</itunes:subtitle>
@@ -31,6 +31,63 @@
     </itunes:category>
     <itunes:category text="Technology"/>
     <podcast:locked>no</podcast:locked>
+    <item>
+      <title>問い合わせ返信のAI下書き活用｜評価は上がっても再問い合わせは減らない実験に学ぶ3設計</title>
+      <itunes:title>問い合わせ返信のAI下書き活用｜評価は上がっても再問い合わせは減らない実験に学ぶ3設計</itunes:title>
+      <description>問い合わせ返信のAI下書きは、誰に効いて、何が良くならないのか。結論は「慣れていない人には大きく効くが、同じ用件の再問い合わせは減るとは限らない」です。業務用ソフト会社の担当者5,172人の分析（1時間の解決件数が平均15%増・スキルが最も低い層は36%増・最も高い層は増えず）、アリババの担当者5,940人の無作為化実験（用件の把握が7.9%短縮・評価は微増・3日以内の再問い合わせは有意な変化なし・評価が最も高かった層は評価が約0.28点低下）、食事宅配会社の138人の実験（返信までの時間が22%短縮）を一次情報から整理し、ほかの仕事と兼ねて返信しているチームが明日から使える「返信支援3設計」を約8分で解説します。
+
+※本番組は、衣株式会社が集めた一次情報をもとに、AI音声（音声合成）による2人対談形式で分かりやすく解説する音声コンテンツです。
+
+■ チャプター（目次）
+00:00 問い合わせ返信のAI下書きは誰に効くのか
+00:54 新人は大きく伸び、上位の人はほぼ変わらない
+02:17 評価は上がっても、再問い合わせは減らなかった
+04:36 海外の実験を自社に当てはめる前の3つの確認
+05:31 兼務のチームが明日から使える返信支援3設計
+
+■ 関連リンク
+・決まった質問には入れた知識の範囲でAIが出典つきで答え、判断が要る相談は人へ引き継ぐ問い合わせ窓口「Banso（バンソウ）」。人が返すときはAIが下書きを作り、送るまでお客様には届きません（14日間無料試用・カード登録不要・AI 50件まで・スタンダードの範囲。試用が終わると、プランに入るまでAIと問い合わせの受付が止まります）：https://banso.koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep13-banso-ai-reply-draft
+・自社の業務への AI 組み込み・開発のご相談（衣株式会社 / koromo）：https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep13-banso-ai-reply-draft
+
+■ 主な一次出典（確認日：2026-12-25）
+・Brynjolfsson、Li、Raymond「Generative AI at Work」（Quarterly Journal of Economics 140巻2号・2025年・5,172人・平均15%増・最も低いスキル層36%増・上司を求める要望が25%近く減）：https://arxiv.org/abs/2304.11771
+・Ni、Wang、Feng、Lu、Wang、Zhou「Generative AI in Action: Field Experimental Evidence from Alibaba's Customer Service Operations」（2026年11月版・2024年1月23日〜2月19日・入社1年未満の5,940人・約256万件のチャット）：https://arxiv.org/abs/2603.29888
+・Harvard Business School Working Knowledge「When AI Chatbots Help People Act More Human」（Zhang、Narayandas の実験の公式紹介記事・138人・256,934件の会話・返信時間22%短縮）：https://www.library.hbs.edu/working-knowledge/when-ai-chatbots-help-people-be-more-human
+※アリババの数字は「AIを使えるようにした」効果です。著者にはアリババの社員が含まれます。3つ目は論文の本文ではなく大学の紹介記事で確認しました。データは2020年〜2024年初めのもので、現在の製品の効果を示すものではありません。
+
+運営：衣株式会社（https://koromo.io/）</description>
+      <itunes:summary>問い合わせ返信のAI下書きは、誰に効いて、何が良くならないのか。結論は「慣れていない人には大きく効くが、同じ用件の再問い合わせは減るとは限らない」です。業務用ソフト会社の担当者5,172人の分析（1時間の解決件数が平均15%増・スキルが最も低い層は36%増・最も高い層は増えず）、アリババの担当者5,940人の無作為化実験（用件の把握が7.9%短縮・評価は微増・3日以内の再問い合わせは有意な変化なし・評価が最も高かった層は評価が約0.28点低下）、食事宅配会社の138人の実験（返信までの時間が22%短縮）を一次情報から整理し、ほかの仕事と兼ねて返信しているチームが明日から使える「返信支援3設計」を約8分で解説します。
+
+※本番組は、衣株式会社が集めた一次情報をもとに、AI音声（音声合成）による2人対談形式で分かりやすく解説する音声コンテンツです。
+
+■ チャプター（目次）
+00:00 問い合わせ返信のAI下書きは誰に効くのか
+00:54 新人は大きく伸び、上位の人はほぼ変わらない
+02:17 評価は上がっても、再問い合わせは減らなかった
+04:36 海外の実験を自社に当てはめる前の3つの確認
+05:31 兼務のチームが明日から使える返信支援3設計
+
+■ 関連リンク
+・決まった質問には入れた知識の範囲でAIが出典つきで答え、判断が要る相談は人へ引き継ぐ問い合わせ窓口「Banso（バンソウ）」。人が返すときはAIが下書きを作り、送るまでお客様には届きません（14日間無料試用・カード登録不要・AI 50件まで・スタンダードの範囲。試用が終わると、プランに入るまでAIと問い合わせの受付が止まります）：https://banso.koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep13-banso-ai-reply-draft
+・自社の業務への AI 組み込み・開発のご相談（衣株式会社 / koromo）：https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep13-banso-ai-reply-draft
+
+■ 主な一次出典（確認日：2026-12-25）
+・Brynjolfsson、Li、Raymond「Generative AI at Work」（Quarterly Journal of Economics 140巻2号・2025年・5,172人・平均15%増・最も低いスキル層36%増・上司を求める要望が25%近く減）：https://arxiv.org/abs/2304.11771
+・Ni、Wang、Feng、Lu、Wang、Zhou「Generative AI in Action: Field Experimental Evidence from Alibaba's Customer Service Operations」（2026年11月版・2024年1月23日〜2月19日・入社1年未満の5,940人・約256万件のチャット）：https://arxiv.org/abs/2603.29888
+・Harvard Business School Working Knowledge「When AI Chatbots Help People Act More Human」（Zhang、Narayandas の実験の公式紹介記事・138人・256,934件の会話・返信時間22%短縮）：https://www.library.hbs.edu/working-knowledge/when-ai-chatbots-help-people-be-more-human
+※アリババの数字は「AIを使えるようにした」効果です。著者にはアリババの社員が含まれます。3つ目は論文の本文ではなく大学の紹介記事で確認しました。データは2020年〜2024年初めのもので、現在の製品の効果を示すものではありません。
+
+運営：衣株式会社（https://koromo.io/）</itunes:summary>
+      <link>https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=show</link>
+      <guid isPermaLink="false">koromo-podcast-ep13-banso-ai-reply-draft</guid>
+      <pubDate>Fri, 25 Dec 2026 05:16:01 +0000</pubDate>
+      <enclosure url="https://github.com/MotokiKasaharaBansuke/koromo-podcast/releases/download/ep13/ep13-banso-ai-reply-draft.m4a" length="12080004" type="audio/x-m4a"/>
+      <itunes:duration>08:06</itunes:duration>
+      <itunes:episode>13</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>衣株式会社（koromo）</itunes:author>
+    </item>
     <item>
       <title>会議の決定事項が消える対策｜54%が次の一手不明、AI議事録の漏れを防ぐ3設計</title>
       <itunes:title>会議の決定事項が消える対策｜54%が次の一手不明、AI議事録の漏れを防ぐ3設計</itunes:title>
