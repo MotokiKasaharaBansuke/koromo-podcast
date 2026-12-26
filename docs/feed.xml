@@ -8,7 +8,7 @@
     <link>https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=show</link>
     <language>ja</language>
     <copyright>© 衣株式会社（koromo）</copyright>
-    <lastBuildDate>Fri, 25 Dec 2026 05:16:01 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:29:56 +0000</lastBuildDate>
     <atom:link href="https://motokikasaharabansuke.github.io/koromo-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>海外の一次報道・公式仕様・実測データから、数人〜数十人規模の会社や現場チームが明日から使えるAIサポート・CRM・SEO・AI開発の実務設計を、毎日約8分の2人対談で整理します。運営：衣株式会社（koromo.io）。※本番組はAI音声（音声合成）による解説です。</description>
     <itunes:subtitle>海外の一次情報から、仕事に使えるAI実務を8分で整理</itunes:subtitle>
@@ -31,6 +31,67 @@
     </itunes:category>
     <itunes:category text="Technology"/>
     <podcast:locked>no</podcast:locked>
+    <item>
+      <title>案内メールをAIに書かせる前に｜人並みに売れても「選ぶ」のは苦手、3つの研究に学ぶ3設計</title>
+      <itunes:title>案内メールをAIに書かせる前に｜人並みに売れても「選ぶ」のは苦手、3つの研究に学ぶ3設計</itunes:title>
+      <description>案内メールをAIに書かせると、本当に売れるのか。結論は「書くことはかなり任せられるが、どれを送るかの判断は人と過去の記録が持つ」です。ワイン通販の無作為化実験（1回あたり約2万7,500人・人が書いたメールとAIのメールは成績がほぼ同じ・1通約3時間の執筆が数秒の下書きに）、メルカリが100万人超で行った件名の実験（メール内の商品クリックは相対24%増・開封率と購入者の割合は有意な増加なし）、AI自身が選んだ5本は成績が悪いと予測された米国の研究を整理し、ほかの仕事と兼ねているチームが明日から使える「案内メール3設計」を約8分で解説します。
+
+※本番組は、衣株式会社が集めた一次情報をもとに、AI音声（音声合成）による2人対談形式で分かりやすく解説する音声コンテンツです。
+
+■ チャプター（目次）
+00:00 AIに書かせた案内メールは売れるのか
+00:54 ワイン通販の実験では、人が書いたメールと互角
+03:01 クリックは24%増、でも買う人は増えなかった
+05:11 自社に当てはめる前の3つの確認
+06:20 兼務のチームが明日から使える案内メール3設計
+
+■ 関連リンク
+・フォームの送信や送ったメールがお客様ごとに時刻順に残り、Claude Code につなぐと案内メールの下書きも頼める顧客管理「musubi（ムスビ）」。一斉の案内が届くのは同意のある顧客だけです（7日間無料試用・カード登録不要・メールはテスト送信も含めて100通まで。開封とクリックの計測・自社ドメインからの送信は試用の対象外。試用が終わると、プランを選ぶまでフォームの受付とメールの送信が止まります）：https://musubi.koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep14-musubi-ai-email-copy
+・自社の業務への AI 組み込み・開発のご相談（衣株式会社 / koromo）：https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep14-musubi-ai-email-copy
+
+■ 主な一次出典（確認日：2026-12-26）
+・シカゴ大学 Booth 応用AIセンター「Large Language Models and Creative Content Design: A Case Study of Email Marketing at Wine Access」（Dubé、Xu・Quantitative Marketing and Economics 2026年掲載論文の公式要約）：https://www.chicagobooth.edu/research/center-for-applied-artificial-intelligence/research/our-faculty-research/2026/large-language-models-and-creative-content-design
+・Chicago Booth Review「AI Is Coming for Marketing Copywriters」（同研究の公式解説・3回目の実験でClaudeを使用）：https://www.chicagobooth.edu/review/ai-is-coming-marketing-department
+・AEA RCT Registry「LLMs and e-mail marketing Follow-up Study II」（同研究の追加実験の登録書・事実を確かめる人を置く計画）：https://www.socialscienceregistry.org/trials/15519
+・Mercari「Using item recommendations and LLMs in marketing email titles」（2025年・100万人超・1週間）：https://arxiv.org/abs/2508.20024
+・ペンシルベニア州立大学の公式発表「Q&amp;A: How can marketers use AI effectively — without losing human judgment?」（Journal of Marketing Research 2026年8月3日公開の論文の解説）：https://www.eurekalert.org/news-releases/1146269
+※ワイン通販と3つ目の研究は、論文の本文ではなく大学側の公式発表で確認しました。3つ目は実際に送った結果ではなく過去の配信記録からの予測です。いずれも個人向けの通販・小売の研究で、会社どうしの取引での効果を示すものではありません。
+
+運営：衣株式会社（https://koromo.io/）</description>
+      <itunes:summary>案内メールをAIに書かせると、本当に売れるのか。結論は「書くことはかなり任せられるが、どれを送るかの判断は人と過去の記録が持つ」です。ワイン通販の無作為化実験（1回あたり約2万7,500人・人が書いたメールとAIのメールは成績がほぼ同じ・1通約3時間の執筆が数秒の下書きに）、メルカリが100万人超で行った件名の実験（メール内の商品クリックは相対24%増・開封率と購入者の割合は有意な増加なし）、AI自身が選んだ5本は成績が悪いと予測された米国の研究を整理し、ほかの仕事と兼ねているチームが明日から使える「案内メール3設計」を約8分で解説します。
+
+※本番組は、衣株式会社が集めた一次情報をもとに、AI音声（音声合成）による2人対談形式で分かりやすく解説する音声コンテンツです。
+
+■ チャプター（目次）
+00:00 AIに書かせた案内メールは売れるのか
+00:54 ワイン通販の実験では、人が書いたメールと互角
+03:01 クリックは24%増、でも買う人は増えなかった
+05:11 自社に当てはめる前の3つの確認
+06:20 兼務のチームが明日から使える案内メール3設計
+
+■ 関連リンク
+・フォームの送信や送ったメールがお客様ごとに時刻順に残り、Claude Code につなぐと案内メールの下書きも頼める顧客管理「musubi（ムスビ）」。一斉の案内が届くのは同意のある顧客だけです（7日間無料試用・カード登録不要・メールはテスト送信も含めて100通まで。開封とクリックの計測・自社ドメインからの送信は試用の対象外。試用が終わると、プランを選ぶまでフォームの受付とメールの送信が止まります）：https://musubi.koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep14-musubi-ai-email-copy
+・自社の業務への AI 組み込み・開発のご相談（衣株式会社 / koromo）：https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep14-musubi-ai-email-copy
+
+■ 主な一次出典（確認日：2026-12-26）
+・シカゴ大学 Booth 応用AIセンター「Large Language Models and Creative Content Design: A Case Study of Email Marketing at Wine Access」（Dubé、Xu・Quantitative Marketing and Economics 2026年掲載論文の公式要約）：https://www.chicagobooth.edu/research/center-for-applied-artificial-intelligence/research/our-faculty-research/2026/large-language-models-and-creative-content-design
+・Chicago Booth Review「AI Is Coming for Marketing Copywriters」（同研究の公式解説・3回目の実験でClaudeを使用）：https://www.chicagobooth.edu/review/ai-is-coming-marketing-department
+・AEA RCT Registry「LLMs and e-mail marketing Follow-up Study II」（同研究の追加実験の登録書・事実を確かめる人を置く計画）：https://www.socialscienceregistry.org/trials/15519
+・Mercari「Using item recommendations and LLMs in marketing email titles」（2025年・100万人超・1週間）：https://arxiv.org/abs/2508.20024
+・ペンシルベニア州立大学の公式発表「Q&amp;A: How can marketers use AI effectively — without losing human judgment?」（Journal of Marketing Research 2026年8月3日公開の論文の解説）：https://www.eurekalert.org/news-releases/1146269
+※ワイン通販と3つ目の研究は、論文の本文ではなく大学側の公式発表で確認しました。3つ目は実際に送った結果ではなく過去の配信記録からの予測です。いずれも個人向けの通販・小売の研究で、会社どうしの取引での効果を示すものではありません。
+
+運営：衣株式会社（https://koromo.io/）</itunes:summary>
+      <link>https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=show</link>
+      <guid isPermaLink="false">koromo-podcast-ep14-musubi-ai-email-copy</guid>
+      <pubDate>Sat, 26 Dec 2026 05:29:56 +0000</pubDate>
+      <enclosure url="https://github.com/MotokiKasaharaBansuke/koromo-podcast/releases/download/ep14/ep14-musubi-ai-email-copy.m4a" length="12499183" type="audio/x-m4a"/>
+      <itunes:duration>08:24</itunes:duration>
+      <itunes:episode>14</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>衣株式会社（koromo）</itunes:author>
+    </item>
     <item>
       <title>問い合わせ返信のAI下書き活用｜評価は上がっても再問い合わせは減らない実験に学ぶ3設計</title>
       <itunes:title>問い合わせ返信のAI下書き活用｜評価は上がっても再問い合わせは減らない実験に学ぶ3設計</itunes:title>
