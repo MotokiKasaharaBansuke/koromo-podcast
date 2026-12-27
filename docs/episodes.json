@@ -222,5 +222,21 @@
     "file_bytes": 12499183,
     "pub_date": "2026-12-26T14:29:56+09:00",
     "bgm": ""
+  },
+  {
+    "episode_number": 15,
+    "theme_index": 2,
+    "date": "2026-12-27",
+    "slug": "tsumugi-ai-article-ranking",
+    "guid": "koromo-podcast-ep15-tsumugi-ai-article-ranking",
+    "title": "AIで書いた記事は検索で落ちる？｜2,000本が3か月で失速した実験に学ぶ記事づくり3設計",
+    "description": "AIで書いた記事は検索で落ちるのか。結論は「AIで書いたことだけが理由で落ちるとは言えない。ただし、手を入れずに大量に出した記事は、最初だけ伸びて失速した実験がある」です。新しいサイト20個にAIの記事を2,000本載せた実験（検索100位以内のページが約3か月で28%から3%へ・16か月の合計クリック1,381回）、同じ会社が人の手を入れて自社ブログに載せた6本（約1年で2,300クリック超）、検索上位のページを調べたAhrefsの調査（1〜3位の5.3%は全文AIと判定）、Googleの公式の決まりを整理し、ほかの仕事と兼ねているチームが明日から使える「記事づくり3設計」を約7分半で解説します。\n\n※本番組は、衣株式会社が集めた一次情報をもとに、AI音声（音声合成）による2人対談形式で分かりやすく解説する音声コンテンツです。\n\n■ チャプター（目次）\n00:00 AIで書いた記事は検索で落ちるのか\n00:51 手を入れない2,000本は、3か月で見えなくなった\n02:49 上位3位の5.3%は全文AI、それでも差がつく理由\n04:26 自社に当てはめる前の3つの確認\n05:25 兼務のチームが明日から使える記事づくり3設計\n\n■ 関連リンク\n・検索データから狙うキーワードを理由つきで提案し、記事の下書きまで作る「つむぎ」。品質チェックに通らない記事は承認できず、勝手に公開しません（Freeプランは月額0円・カード登録不要・登録時の8クレジットで記事の下書き2本相当まで）：https://tsumugi.koromo.io/?utm_source=podcast&utm_medium=audio&utm_campaign=ep15-tsumugi-ai-article-ranking\n・自社の業務への AI 組み込み・開発のご相談（衣株式会社 / koromo）：https://koromo.io/?utm_source=podcast&utm_medium=audio&utm_campaign=ep15-tsumugi-ai-article-ranking\n\n■ 主な一次出典（確認日：2026-12-27）\n・SE Ranking「How AI-Generated Content Performs: Experiment Results」（2026年3月19日・新しいサイト20個に2,000本／自社ブログに6本）：https://seranking.com/blog/ai-content-experiment/\n・Ahrefs「Google Doesn't Punish AI Content; It Punishes Bad Content (331k Pages Studied)」（2026年6月に検索上位のページを収集）：https://ahrefs.com/blog/google-doesnt-punish-ai-content/\n・Google 検索セントラル「Spam policies for Google web search」（Scaled content abuse）：https://developers.google.com/search/docs/essentials/spam-policies\n・Google 検索セントラル「Google Search's guidance on using generative AI content on your website」：https://developers.google.com/search/docs/fundamentals/using-gen-ai-content\n※2,000本と6本は、新しいサイトと長く続くブログの違いがあり、同じ条件の比較ではありません。Ahrefsの調査は相関を見たもので、AIの判定も完全ではないと明記されています。どちらも検索対策の道具を売る会社の調査です。\n\n運営：衣株式会社（https://koromo.io/）",
+    "audio_url": "https://github.com/MotokiKasaharaBansuke/koromo-podcast/releases/download/ep15/ep15-tsumugi-ai-article-ranking.m4a",
+    "youtube_url": "",
+    "link": "https://koromo.io/?utm_source=podcast&utm_medium=audio&utm_campaign=show",
+    "duration_s": 445,
+    "file_bytes": 11041824,
+    "pub_date": "2026-12-27T14:08:55+09:00",
+    "bgm": ""
   }
 ]
