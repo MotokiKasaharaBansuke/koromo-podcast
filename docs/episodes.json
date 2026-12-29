@@ -254,5 +254,21 @@
     "file_bytes": 11538414,
     "pub_date": "2026-12-28T14:07:14+09:00",
     "bgm": ""
+  },
+  {
+    "episode_number": 17,
+    "theme_index": 0,
+    "date": "2026-12-29",
+    "slug": "banso-human-handoff",
+    "guid": "koromo-podcast-ep17-banso-human-handoff",
+    "title": "AIの問い合わせ窓口に人の出口は要る？｜87%が必須、人が見えると信頼2倍の調査に学ぶ3設計",
+    "description": "AIの問い合わせ窓口に、人へ代わる出口は要るのか。結論は「要る。隠すより見せたほうが、AIそのものが信頼される」です。3,566人に聞いた調査（87%が人に代われる道は欠かせないと回答・AIを使う気がない人の考えを変える一番の条件も「人に代われること」）、欧米の消費者3,000人の調査（人に代われると分かっているとAIへの信頼は26%から55%へ・92%は人を求めるまで10分も待たない・約3人に1人が同じ説明を二度させられた）、2028年までに人が受ける問い合わせが30%増えるという予測を整理し、ほかの仕事と兼ねて窓口を受け持つチームが明日から使える「窓口3設計」を約7分で解説します。\n\n※本番組は、衣株式会社が集めた一次情報をもとに、AI音声（音声合成）による2人対談形式で分かりやすく解説する音声コンテンツです。\n\n■ チャプター（目次）\n00:00 AIの問い合わせ窓口に人への出口は要るのか\n00:49 87%が人への道は欠かせないと回答\n02:37 人が見えると、AIへの信頼は26%から55%へ\n04:10 海外の調査を自社に当てはめる前の3つの確認\n05:23 兼務のチームが明日から使える窓口3設計\n\n■ 関連リンク\n・決まった質問には入れた知識の範囲でAIが出典つきで答え、判断が要る相談は理由つきで担当者の Slack に引き継ぐ問い合わせ窓口「Banso（バンソウ）」。サイトのチャット・メール・フォーム・LINE を1つの受信箱で受けます（14日間無料試用・カード不要）：https://banso.koromo.io/?utm_source=podcast&utm_medium=audio&utm_campaign=ep17-banso-human-handoff\n・自社の業務への AI 組み込み・開発のご相談（衣株式会社 / koromo）：https://koromo.io/?utm_source=podcast&utm_medium=audio&utm_campaign=ep17-banso-human-handoff\n\n■ 主な一次出典（確認日：2026-12-29）\n・Gartner「Gartner Survey Finds 87% of Customers Say Companies Using GenAI for Customer Service Must Provide Access to a Human Agent」（2026年8月4日・企業向けと個人向けの顧客3,566人・2026年2〜3月調査・50%がやりとりが楽になったと回答・生成AIを使う人の58%が手続きまで任せた経験あり、企業向けでは74%）：https://www.gartner.com/en/newsroom/press-releases/2026-08-04-gartner-survey-finds-87-percent-of-customers-say-companies-using-genai-for-customer-service-must-provide-access-to-a-human-agent0\n・Five9「New Five9 Research Reveals Consumers Embrace AI in Customer Service, But Trust Still Depends on Having a Person Within Reach」（2026年10月14日・アメリカ、イギリス、ドイツの消費者3,000人・2026年4月にHanover Researchが調査・AIをやめる最多の理由は何度も誤解されること46%・71%がAIと話しているかを知ることはとても重要と回答）：https://www.businesswire.com/news/home/20261014399174/en/\n・Gartner「Gartner Predicts GenAI Cost Per Resolution for Customer Service Will Exceed Offshore Human Agent Costs by 2030」（2026年1月26日・2030年までに生成AIの1件あたりの解決費用は3ドル超・2028年までに規制の変化で人が受ける問い合わせが30%増）：https://www.gartner.com/en/newsroom/press-releases/2026-01-26-gartner-predicts-genai-cost-per-resolution-for-customer-service-will-exceed-offshore-human-agent-costs-by-2030\n※二つの調査は本人の回答で、実際の行動を測ったものではありません。Five9 は問い合わせ窓口の仕組みを提供する会社です。費用と規制の数字はガートナーの予測で、決まった法律ではありません。いずれも日本の回答者の数字ではありません。\n\n運営：衣株式会社（https://koromo.io/）",
+    "audio_url": "https://github.com/MotokiKasaharaBansuke/koromo-podcast/releases/download/ep17/ep17-banso-human-handoff.m4a",
+    "youtube_url": "",
+    "link": "https://koromo.io/?utm_source=podcast&utm_medium=audio&utm_campaign=show",
+    "duration_s": 434,
+    "file_bytes": 10741239,
+    "pub_date": "2026-12-29T14:11:08+09:00",
+    "bgm": ""
   }
 ]
