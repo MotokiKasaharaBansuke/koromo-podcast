@@ -270,5 +270,21 @@
     "file_bytes": 10741239,
     "pub_date": "2026-12-29T14:11:08+09:00",
     "bgm": ""
+  },
+  {
+    "episode_number": 18,
+    "theme_index": 1,
+    "date": "2026-12-30",
+    "slug": "musubi-pricing-consumption-gap",
+    "guid": "koromo-podcast-ep18-musubi-pricing-consumption-gap",
+    "title": "資料請求からの追客が失敗する理由｜開くまで47.7時間と料金公開1.7倍に学ぶ3設計",
+    "description": "資料請求やホワイトペーパーのダウンロードから追客しても、なぜ商談につながらないのか。結論は「資料を落とした瞬間はまだ開いてすらいないことが多く、点数を足す追客をやめて『読むまでの待ち時間』と『料金ページを見たか』で動きを分けるのが近道」です。NetLine の 2026 年版レポート（2025 年の一次行動データ 720 万件・登録から資料を開くまで平均 47.7 時間・6〜12 か月の中期検討が前年比 78.6% 増）、Forrester の公式ブログ（従来の MQL 運用は受注 1% 未満・点数づけの多くは根拠が薄い）、HockeyStack Labs の実測分析（法人向け SaaS 80 社・3,100 万人超のユニーク訪問者・料金ページはデモ依頼ページの 13 倍の訪問者・料金非公開はフォーム送信率 4.6% 対 公開 2.8% でも、商談化率は公開が 17.50% 対 非公開 10.31% で 1.7 倍）を一次情報から整理し、ほかの仕事と兼ねて追客しているチームが明日から使える「追客 3 設計」を約 10 分半で解説します。\n\n※本番組は、衣株式会社が集めた一次情報をもとに、AI 音声（音声合成）による 2 人対談形式で分かりやすく解説する音声コンテンツです。\n\n■ チャプター（目次）\n00:00 資料請求の直後に連絡しても、なぜ断られるのか\n01:09 720万件の実測「資料を開くまで47.7時間」\n04:02 料金を隠すと送信増、でも商談化は公開が1.7倍\n06:28 海外の数字を自社に当てはめる前の3つの確認\n07:53 兼務のチームが明日から使える追客3設計\n\n■ 関連リンク\n・フォーム送信・資料請求・ふだんのメール・製品の新規登録・Stripe の契約・サイトで見たページ（タグを貼り同じブラウザからフォームを送った人）を 1 人の顧客の時系列に自動でまとめ、料金ページを見た人への案内や資料請求の 2 日後の追客も同意した人へ自動で届けられる顧客管理「musubi（ムスビ）」（7 日間無料試用・カード登録不要・試用後の自動課金なし・テスト送信含め 100 通までメール送信可・月額 2,980 円税込みから）：https://musubi.koromo.io/?utm_source=podcast&utm_medium=audio&utm_campaign=ep18-musubi-pricing-consumption-gap\n・自社の追客導線や業務への AI 組み込み・開発のご相談（衣株式会社 / koromo）：https://koromo.io/?utm_source=podcast&utm_medium=audio&utm_campaign=ep18-musubi-pricing-consumption-gap\n\n■ 主な一次出典（確認日：2026-12-30）\n・NetLine「2026 State of B2B Content Consumption & Demand Report（10th Annual Edition）」（2025 年の一次行動データ 720 万件の登録分析・登録から開封までの待ち時間 47.7 時間／前年比 +23.9%・eBook 46.4 時間・ホワイトペーパー 26.4 時間・3 か月以内 7.0%／前年比 -15.7%・6〜12 か月 28.4%／前年比 +78.6%・12 か月以内計 45.9%）：https://img.netline.com/images/mimages/netline/assets/2026-State-of-B2B-Content-Consumption-Demand-Report-NETLINE.pdf\n・Forrester 公式ブログ「Saying Goodbye To MQLs: Six MQL Myths Squashed To Shift Your Leads-Based Culture」（2023 年 10 月 30 日公開・従来のリード中心の MQL 運用はファネル上部から受注まで 1% 未満・多くのスコアリングは根拠のない作り話）：https://www.forrester.com/blogs/saying-goodbye-to-mqls-6-mql-myths-squashed-to-shift-your-leads-based-culture/\n・HockeyStack Labs「The State of Pricing, Demo, and Case Study Pages」（法人向け SaaS 80 社・ARR 500 万ドル〜10 億ドル・3,100 万人超のユニーク訪問者・料金ページはデモ依頼ページの 13 倍の訪問者・直帰率 39% 対 70%・滞在時間 1.8 倍・フォーム送信率 非公開 4.6% 対 公開 2.8%・商談化率 公開 17.50% 対 非公開 10.31% で 1.7 倍・閲覧ページ数 4.26 対 2.57・滞在時間 3 分 25 秒 対 2 分 31 秒・非公開でデモ送信確率 -9.5%）：https://www.hockeystack.com/lab-blog-posts/state-of-pricing-demo-case-study-pages\n※NetLine は資料配信ネットワーク上の登録データであり、自社サイトへの直接の問い合わせとは母集団が異なります（提供元自身もリード獲得支援の会社です）。HockeyStack は海外の中堅〜大手 SaaS 80 社のデータで、会社ごとの計測期間も 1 か月〜18 か月と幅があります。Forrester は複数部門が関わる大企業の購買チームを前提にしています。いずれも日本の小規模チームの数値そのものではありません。\n\n運営：衣株式会社（https://koromo.io/）",
+    "audio_url": "https://github.com/MotokiKasaharaBansuke/koromo-podcast/releases/download/ep18/ep18-musubi-pricing-consumption-gap.m4a",
+    "youtube_url": "",
+    "link": "https://koromo.io/?utm_source=podcast&utm_medium=audio&utm_campaign=show",
+    "duration_s": 627,
+    "file_bytes": 15683659,
+    "pub_date": "2026-12-30T14:09:35+09:00",
+    "bgm": ""
   }
 ]
