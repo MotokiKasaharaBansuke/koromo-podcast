@@ -8,7 +8,7 @@
     <link>https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=show</link>
     <language>ja</language>
     <copyright>© 衣株式会社（koromo）</copyright>
-    <lastBuildDate>Wed, 30 Dec 2026 05:09:35 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 05:07:10 +0000</lastBuildDate>
     <atom:link href="https://motokikasaharabansuke.github.io/koromo-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>海外の一次報道・公式仕様・実測データから、数人〜数十人規模の会社や現場チームが明日から使えるAIサポート・CRM・SEO・AI開発の実務設計を、毎日約8分の2人対談で整理します。運営：衣株式会社（koromo.io）。※本番組はAI音声（音声合成）による解説です。</description>
     <itunes:subtitle>海外の一次情報から、仕事に使えるAI実務を8分で整理</itunes:subtitle>
@@ -31,6 +31,65 @@
     </itunes:category>
     <itunes:category text="Technology"/>
     <podcast:locked>no</podcast:locked>
+    <item>
+      <title>AI検索対策でllms.txtは要る？｜97%未読とJS非実行の実測に学ぶサイト3設計</title>
+      <itunes:title>AI検索対策でllms.txtは要る？｜97%未読とJS非実行の実測に学ぶサイト3設計</itunes:title>
+      <description>AI検索対策で話題の llms.txt は、一般の会社サイトに置く必要があるのか。結論は「急いで作る必要はなく、大事な本文が素の HTML で読めることと、404 エラーやリンク切れの放置をなくすほうがはるかに効く」です。Ahrefs の 13 万 7,210 ドメイン実測（導入 28% のうち 97% が 1 か月間アクセスゼロ・AI ボットからの未設置サイト探索ゼロ）、Vercel×MERJ の AI クローラー実測（主要 AI クローラーは JavaScript 非実行・ChatGPT 34.82% と Claude 34.16% が 404 に遭遇）、Google 検索セントラル公式ガイド（2026 年 12 月更新・llms.txt や細切れ化・AI 向け書き換えは不要）を一次情報から整理し、ほかの仕事と兼ねて自社サイトを運用するチームが明日から使える「サイト 3 設計」を約 9 分で解説します。
+
+※本番組は、衣株式会社が集めた一次情報をもとに、AI音声（音声合成）による2人対談形式で分かりやすく解説する音声コンテンツです。
+
+■ チャプター（目次）
+00:00 AI検索対策でllms.txtは本当に要るのか
+01:11 13.7万サイト調査「97%が一度も読まれず」
+03:47 JS非実行と404エラー34%超の落とし穴
+05:56 海外の調査を自社に当てはめる前の3つの確認
+07:11 兼務のチームが明日から使えるサイト3設計
+
+■ 関連リンク
+・フォーム付きLPも、お知らせや記事を並べるCMSサイトもひとつの画面で作れ、リンク切れなどの公開前チェックや登録不要の無料AI LP診断も使える「のぼり / Nobori」（Freeプランは月額0円・カード登録不要でLP 1枚を公開まで試用可能・月間訪問1万・フォーム回答月100件まで、ページ追加・CMS・独自ドメインはLite月額1,100円税込みから）：https://nobori.koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep19-nobori-llmstxt-ai-crawler
+・自社のWeb集客導線や業務への AI 組み込み・開発のご相談（衣株式会社 / koromo）：https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep19-nobori-llmstxt-ai-crawler
+
+■ 主な一次出典（確認日：2026-12-31）
+・Ahrefs 公式調査「We Analyzed 137K Sites: 97% of llms.txt Files Never Get Read」（2026年6月公開・2026年5月の 137,210 ドメインのログ分析・導入 28% 約38,000ドメインのうち 97% がアクセスゼロ・取得の 96% がボット・AI ボット 19.5%・調査ツール 12%・未設置サイト探索ゼロ）：https://ahrefs.com/blog/llmstxt-study/
+・Ahrefs 公式解説「What Is llms.txt, and Should You Care About It?」（2026年6月15日更新・主要 LLM 提供元の採用状況整理）：https://ahrefs.com/blog/what-is-llms-txt/
+・Vercel × MERJ 共同調査「The rise of the AI crawler」（2024年12月17日公開・2025年2月6日更新・Googlebot 45億回に対し GPTBot 5.69億回・Claude 3.70億回・PerplexityBot 2,440万回・主要 AI クローラーは JavaScript 非実行・404 遭遇率 ChatGPT 34.82% / Claude 34.16% 対 Googlebot 8.22%）：https://vercel.com/blog/the-rise-of-the-ai-crawler
+・Google 検索セントラル公式ガイド「Google's Guide to Optimizing for Generative AI Features on Google Search」（2026年12月2日 UTC 更新・Mythbusting 節で llms.txt や特別マークアップ・細切れ化・AI 向け書き換えは不要と明記）：https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
+※Ahrefs の対象は自社解析ツール利用サイトのため技術・SEO 意識が高い層に偏っており、開発者向けドキュメントではコーディング AI 向けの実利があります。Vercel のクローラー実測は 2024 年末〜2025 年初頭時点のデータであり、提供元自身もサーバー側描画基盤を提供する会社です。Google 公式ガイドは Google 検索の仕様であり、他社 AI 検索すべてを保証するものではありません。
+
+運営：衣株式会社（https://koromo.io/）</description>
+      <itunes:summary>AI検索対策で話題の llms.txt は、一般の会社サイトに置く必要があるのか。結論は「急いで作る必要はなく、大事な本文が素の HTML で読めることと、404 エラーやリンク切れの放置をなくすほうがはるかに効く」です。Ahrefs の 13 万 7,210 ドメイン実測（導入 28% のうち 97% が 1 か月間アクセスゼロ・AI ボットからの未設置サイト探索ゼロ）、Vercel×MERJ の AI クローラー実測（主要 AI クローラーは JavaScript 非実行・ChatGPT 34.82% と Claude 34.16% が 404 に遭遇）、Google 検索セントラル公式ガイド（2026 年 12 月更新・llms.txt や細切れ化・AI 向け書き換えは不要）を一次情報から整理し、ほかの仕事と兼ねて自社サイトを運用するチームが明日から使える「サイト 3 設計」を約 9 分で解説します。
+
+※本番組は、衣株式会社が集めた一次情報をもとに、AI音声（音声合成）による2人対談形式で分かりやすく解説する音声コンテンツです。
+
+■ チャプター（目次）
+00:00 AI検索対策でllms.txtは本当に要るのか
+01:11 13.7万サイト調査「97%が一度も読まれず」
+03:47 JS非実行と404エラー34%超の落とし穴
+05:56 海外の調査を自社に当てはめる前の3つの確認
+07:11 兼務のチームが明日から使えるサイト3設計
+
+■ 関連リンク
+・フォーム付きLPも、お知らせや記事を並べるCMSサイトもひとつの画面で作れ、リンク切れなどの公開前チェックや登録不要の無料AI LP診断も使える「のぼり / Nobori」（Freeプランは月額0円・カード登録不要でLP 1枚を公開まで試用可能・月間訪問1万・フォーム回答月100件まで、ページ追加・CMS・独自ドメインはLite月額1,100円税込みから）：https://nobori.koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep19-nobori-llmstxt-ai-crawler
+・自社のWeb集客導線や業務への AI 組み込み・開発のご相談（衣株式会社 / koromo）：https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep19-nobori-llmstxt-ai-crawler
+
+■ 主な一次出典（確認日：2026-12-31）
+・Ahrefs 公式調査「We Analyzed 137K Sites: 97% of llms.txt Files Never Get Read」（2026年6月公開・2026年5月の 137,210 ドメインのログ分析・導入 28% 約38,000ドメインのうち 97% がアクセスゼロ・取得の 96% がボット・AI ボット 19.5%・調査ツール 12%・未設置サイト探索ゼロ）：https://ahrefs.com/blog/llmstxt-study/
+・Ahrefs 公式解説「What Is llms.txt, and Should You Care About It?」（2026年6月15日更新・主要 LLM 提供元の採用状況整理）：https://ahrefs.com/blog/what-is-llms-txt/
+・Vercel × MERJ 共同調査「The rise of the AI crawler」（2024年12月17日公開・2025年2月6日更新・Googlebot 45億回に対し GPTBot 5.69億回・Claude 3.70億回・PerplexityBot 2,440万回・主要 AI クローラーは JavaScript 非実行・404 遭遇率 ChatGPT 34.82% / Claude 34.16% 対 Googlebot 8.22%）：https://vercel.com/blog/the-rise-of-the-ai-crawler
+・Google 検索セントラル公式ガイド「Google's Guide to Optimizing for Generative AI Features on Google Search」（2026年12月2日 UTC 更新・Mythbusting 節で llms.txt や特別マークアップ・細切れ化・AI 向け書き換えは不要と明記）：https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
+※Ahrefs の対象は自社解析ツール利用サイトのため技術・SEO 意識が高い層に偏っており、開発者向けドキュメントではコーディング AI 向けの実利があります。Vercel のクローラー実測は 2024 年末〜2025 年初頭時点のデータであり、提供元自身もサーバー側描画基盤を提供する会社です。Google 公式ガイドは Google 検索の仕様であり、他社 AI 検索すべてを保証するものではありません。
+
+運営：衣株式会社（https://koromo.io/）</itunes:summary>
+      <link>https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=show</link>
+      <guid isPermaLink="false">koromo-podcast-ep19-nobori-llmstxt-ai-crawler</guid>
+      <pubDate>Thu, 31 Dec 2026 05:07:10 +0000</pubDate>
+      <enclosure url="https://github.com/MotokiKasaharaBansuke/koromo-podcast/releases/download/ep19/ep19-nobori-llmstxt-ai-crawler.m4a" length="13266587" type="audio/x-m4a"/>
+      <itunes:duration>08:52</itunes:duration>
+      <itunes:episode>19</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>衣株式会社（koromo）</itunes:author>
+    </item>
     <item>
       <title>資料請求からの追客が失敗する理由｜開くまで47.7時間と料金公開1.7倍に学ぶ3設計</title>
       <itunes:title>資料請求からの追客が失敗する理由｜開くまで47.7時間と料金公開1.7倍に学ぶ3設計</itunes:title>
