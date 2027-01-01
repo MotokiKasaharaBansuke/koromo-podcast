@@ -8,7 +8,7 @@
     <link>https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=show</link>
     <language>ja</language>
     <copyright>© 衣株式会社（koromo）</copyright>
-    <lastBuildDate>Thu, 31 Dec 2026 05:07:10 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 05:24:04 +0000</lastBuildDate>
     <atom:link href="https://motokikasaharabansuke.github.io/koromo-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>海外の一次報道・公式仕様・実測データから、数人〜数十人規模の会社や現場チームが明日から使えるAIサポート・CRM・SEO・AI開発の実務設計を、毎日約8分の2人対談で整理します。運営：衣株式会社（koromo.io）。※本番組はAI音声（音声合成）による解説です。</description>
     <itunes:subtitle>海外の一次情報から、仕事に使えるAI実務を8分で整理</itunes:subtitle>
@@ -31,6 +31,65 @@
     </itunes:category>
     <itunes:category text="Technology"/>
     <podcast:locked>no</podcast:locked>
+    <item>
+      <title>社内AI導入が成果につながらない理由｜95%停滞と余力66%放置を超える業務3設計</title>
+      <itunes:title>社内AI導入が成果につながらない理由｜95%停滞と余力66%放置を超える業務3設計</itunes:title>
+      <description>社内AI導入や業務へのAI組み込みを進めても、なぜ個人の作業が少し速くなるだけで会社全体の成果につながらないのか。結論は「AIを配って終わりにして業務の流れそのものを変えておらず、浮いた時間の使い先と確認の関門が決まっていないから」です。MIT Project NANDAの2025年報告（公開事例300件超・52社聞き取り・経営層153人アンケート・95%が損益への測定可能な効果なし・公式LLM契約40%に対し個人AI利用90%超）、BCGの2026年6月調査（日本を含む14の国と地域・1万1,749人・一般従業員のAI日常利用74%/日本66%・42%が週1営業日以上捻出も66%に使い先の指針なし・41%が認知的負荷増）、McKinseyの国際調査（利用88%でも営業利益5%以上寄与かつ大きな価値の高成果企業は6%・高成果企業の約4分の3が業務フローを再設計）を一次情報から整理し、ほかの仕事と兼ねてAI導入を進めるチームが明日から使える「業務3設計」を約11分で解説します。
+
+※本番組は、衣株式会社が集めた一次情報をもとに、AI音声（音声合成）による2人対談形式で分かりやすく解説する音声コンテンツです。
+
+■ チャプター（目次）
+00:00 なぜ社内でAIを使っているのに成果が出ないのか
+01:13 95%が損益効果ゼロ、裏で広がるシャドーAI
+03:50 浮いた時間の66%が放置、差を分ける業務再設計
+07:07 海外の調査を自社に当てはめる前の3つの確認
+08:38 兼務のチームが明日から使える業務3設計
+
+■ 関連リンク
+・自社の業務へのAI組み込み・業務システム開発のご相談「koromo（コロモ）」。要件が固まっていなくても、30分の無料相談で代表が直接お話を伺い、動く画面を触りながら毎週確かめて進められます（衣株式会社）：https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep20-koromo-ai-workflow-redesign
+・会議の約束と決まったことをボット不参加・音声非保存でMacに残す「Recall（リコール）」（macOS 26以降・Appleシリコン対応・アカウント登録不要・文字起こし無料）：https://recall.koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep20-koromo-ai-workflow-redesign
+
+■ 主な一次出典（確認日：2027-01-01）
+・MIT Project NANDA「The GenAI Divide: State of AI in Business 2025」（2025年7月公開・2025年1〜6月調査・公開事例300件超/52社聞き取り/経営層153人アンケート・95%が損益への測定可能な効果なし・専用AI本番定着5%・公式LLM契約40%対シャドーAI利用90%超・自社独自開発は失敗率2倍）：https://mlq.ai/media/quarterly_decks/v0.1_State_of_AI_in_Business_2025_Report.pdf
+・ボストン コンサルティング グループ（BCG / BCG X）「AI at Work: Strategy Matters More Than Tools」（2026年6月発表・日本を含む世界14の国と地域・1万1,749人調査・一般従業員の日常利用74%/日本66%・週1営業日以上創出42%・活用指針不足66%・認知的負荷増41%・業務プロセス再設計企業は事業成果実感+24ポイント）：https://www.bcg.com/publications/2026/ai-at-work-why-strategy-matters-more-than-tools
+・ボストン コンサルティング グループ 日本語公式プレスリリース（PR TIMES・2026年6月10日発表・上記調査の日本データ含む詳細）：https://prtimes.com/main/html/rd/p/000000043.000145445.html
+・McKinsey &amp; Company「The State of AI」（2025年11月調査1,993人・2026年追跡調査1,719人・利用88%・営業利益5%以上寄与かつ大きな価値の高成果企業6%・高成果企業の約75%が業務フロー再設計対その他約25%）：https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai
+※MIT Project NANDAは予備報告（Preliminary Findings）で聞き取り・アンケートの母数が小さく、損益への直接効果という厳しい基準で測っています。BCGとMcKinseyはいずれも自己申告アンケートであり、コンサルティング会社による調査かつ大企業比率が高めです。3つの調査は対象や指標の定義が異なるため数字を単純比較はできません。
+
+運営：衣株式会社（https://koromo.io/）</description>
+      <itunes:summary>社内AI導入や業務へのAI組み込みを進めても、なぜ個人の作業が少し速くなるだけで会社全体の成果につながらないのか。結論は「AIを配って終わりにして業務の流れそのものを変えておらず、浮いた時間の使い先と確認の関門が決まっていないから」です。MIT Project NANDAの2025年報告（公開事例300件超・52社聞き取り・経営層153人アンケート・95%が損益への測定可能な効果なし・公式LLM契約40%に対し個人AI利用90%超）、BCGの2026年6月調査（日本を含む14の国と地域・1万1,749人・一般従業員のAI日常利用74%/日本66%・42%が週1営業日以上捻出も66%に使い先の指針なし・41%が認知的負荷増）、McKinseyの国際調査（利用88%でも営業利益5%以上寄与かつ大きな価値の高成果企業は6%・高成果企業の約4分の3が業務フローを再設計）を一次情報から整理し、ほかの仕事と兼ねてAI導入を進めるチームが明日から使える「業務3設計」を約11分で解説します。
+
+※本番組は、衣株式会社が集めた一次情報をもとに、AI音声（音声合成）による2人対談形式で分かりやすく解説する音声コンテンツです。
+
+■ チャプター（目次）
+00:00 なぜ社内でAIを使っているのに成果が出ないのか
+01:13 95%が損益効果ゼロ、裏で広がるシャドーAI
+03:50 浮いた時間の66%が放置、差を分ける業務再設計
+07:07 海外の調査を自社に当てはめる前の3つの確認
+08:38 兼務のチームが明日から使える業務3設計
+
+■ 関連リンク
+・自社の業務へのAI組み込み・業務システム開発のご相談「koromo（コロモ）」。要件が固まっていなくても、30分の無料相談で代表が直接お話を伺い、動く画面を触りながら毎週確かめて進められます（衣株式会社）：https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep20-koromo-ai-workflow-redesign
+・会議の約束と決まったことをボット不参加・音声非保存でMacに残す「Recall（リコール）」（macOS 26以降・Appleシリコン対応・アカウント登録不要・文字起こし無料）：https://recall.koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep20-koromo-ai-workflow-redesign
+
+■ 主な一次出典（確認日：2027-01-01）
+・MIT Project NANDA「The GenAI Divide: State of AI in Business 2025」（2025年7月公開・2025年1〜6月調査・公開事例300件超/52社聞き取り/経営層153人アンケート・95%が損益への測定可能な効果なし・専用AI本番定着5%・公式LLM契約40%対シャドーAI利用90%超・自社独自開発は失敗率2倍）：https://mlq.ai/media/quarterly_decks/v0.1_State_of_AI_in_Business_2025_Report.pdf
+・ボストン コンサルティング グループ（BCG / BCG X）「AI at Work: Strategy Matters More Than Tools」（2026年6月発表・日本を含む世界14の国と地域・1万1,749人調査・一般従業員の日常利用74%/日本66%・週1営業日以上創出42%・活用指針不足66%・認知的負荷増41%・業務プロセス再設計企業は事業成果実感+24ポイント）：https://www.bcg.com/publications/2026/ai-at-work-why-strategy-matters-more-than-tools
+・ボストン コンサルティング グループ 日本語公式プレスリリース（PR TIMES・2026年6月10日発表・上記調査の日本データ含む詳細）：https://prtimes.com/main/html/rd/p/000000043.000145445.html
+・McKinsey &amp; Company「The State of AI」（2025年11月調査1,993人・2026年追跡調査1,719人・利用88%・営業利益5%以上寄与かつ大きな価値の高成果企業6%・高成果企業の約75%が業務フロー再設計対その他約25%）：https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai
+※MIT Project NANDAは予備報告（Preliminary Findings）で聞き取り・アンケートの母数が小さく、損益への直接効果という厳しい基準で測っています。BCGとMcKinseyはいずれも自己申告アンケートであり、コンサルティング会社による調査かつ大企業比率が高めです。3つの調査は対象や指標の定義が異なるため数字を単純比較はできません。
+
+運営：衣株式会社（https://koromo.io/）</itunes:summary>
+      <link>https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=show</link>
+      <guid isPermaLink="false">koromo-podcast-ep20-koromo-ai-workflow-redesign</guid>
+      <pubDate>Fri, 01 Jan 2027 05:24:04 +0000</pubDate>
+      <enclosure url="https://github.com/MotokiKasaharaBansuke/koromo-podcast/releases/download/ep20/ep20-koromo-ai-workflow-redesign.m4a" length="17017614" type="audio/x-m4a"/>
+      <itunes:duration>11:21</itunes:duration>
+      <itunes:episode>20</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>衣株式会社（koromo）</itunes:author>
+    </item>
     <item>
       <title>AI検索対策でllms.txtは要る？｜97%未読とJS非実行の実測に学ぶサイト3設計</title>
       <itunes:title>AI検索対策でllms.txtは要る？｜97%未読とJS非実行の実測に学ぶサイト3設計</itunes:title>
