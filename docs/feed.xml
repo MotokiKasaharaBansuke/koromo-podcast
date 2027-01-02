@@ -8,7 +8,7 @@
     <link>https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=show</link>
     <language>ja</language>
     <copyright>© 衣株式会社（koromo）</copyright>
-    <lastBuildDate>Fri, 01 Jan 2027 05:24:04 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 05:29:24 +0000</lastBuildDate>
     <atom:link href="https://motokikasaharabansuke.github.io/koromo-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>海外の一次報道・公式仕様・実測データから、数人〜数十人規模の会社や現場チームが明日から使えるAIサポート・CRM・SEO・AI開発の実務設計を、毎日約8分の2人対談で整理します。運営：衣株式会社（koromo.io）。※本番組はAI音声（音声合成）による解説です。</description>
     <itunes:subtitle>海外の一次情報から、仕事に使えるAI実務を8分で整理</itunes:subtitle>
@@ -31,6 +31,63 @@
     </itunes:category>
     <itunes:category text="Technology"/>
     <podcast:locked>no</podcast:locked>
+    <item>
+      <title>FAQ・ヘルプ管理の罠｜古い知識で最大75%誤答、自己解決14%の壁を超える3設計</title>
+      <itunes:title>FAQ・ヘルプ管理の罠｜古い知識で最大75%誤答、自己解決14%の壁を超える3設計</itunes:title>
+      <description>FAQ・ヘルプ管理やAIサポートを入れても、なぜ誤回答が出て問い合わせが減らないのか。結論は「AIの性能よりも、放置された古い資料が正しい答えを上書きしてしまい、さらに公開ページとお客様の探し方がズレているから」です。ルール変更317件を検証した2026年9月の研究（古い資料に従えと指示するとLlamaで66%・Qwenで75%が誤答に反転、一方「いつ効力を失ったか」を明示すると大きめのモデルはほぼ完璧に切り替え）、Gartnerの2つの大規模調査（顧客5,728人・73%がセルフサービスを使うのに自己解決は14%・簡単な用件でも36%・見つからない43%/理解されない45%、消費者5,801人・51%が検索やAIなど外部から開始・自社完結22%）を一次情報から整理し、ほかの仕事と兼ねて窓口を受け持つチームが明日から直せる「知識管理3設計」を約10分で解説します。
+
+※本番組は、衣株式会社が集めた一次情報をもとに、AI音声（音声合成）による2人対談形式で分かりやすく解説する音声コンテンツです。
+
+■ チャプター（目次）
+00:00 ヘルプやFAQを入れても、なぜ問い合わせが減らないのか
+01:06 古い資料で最大75%が誤答に反転する最新実験
+03:35 自己解決14%と外部検索51%が示す窓口のズレ
+06:05 海外の実験と調査を自社に当てはめる前の3つの確認
+07:36 兼務のチームが明日から直せる知識管理3設計
+
+■ 関連リンク
+・入れた知識の範囲でAIが出典つきで答え、判断が要る相談は理由つきで担当者のSlackへ引き継ぐ問い合わせ窓口「Banso（バンソウ）」。サイトのチャット・メール・フォーム・LINEをひとつの受信箱で受け、人が返した会話からAIが次の知識の追加案を作り、公開前に質問で試してから出せます（14日間無料試用・カード登録不要・スタンダードの範囲・AI返信会話50件または500クレジットまで・試用後の自動課金なし）：https://banso.koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep21-banso-stale-faq-knowledge
+・自社の業務への AI 組み込み・開発のご相談（衣株式会社 / koromo）：https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep21-banso-stale-faq-knowledge
+
+■ 主な一次出典（確認日：2027-01-02）
+・Ahmed、Poech、Röttger「Stale-Document Poisoning: When Outdated Retrieval Overrides Correct Model Answers」（arXiv:2609.31342・2026年9月25日公開・医療/法律/ソフト/規約の317件の知識逆転ベンチマーク・指示なしでLlama 30%/Qwen 37%、文書準拠指示ありでLlama 66%/Qwen 75%が誤答に反転、最新文書では97〜100%追従・適用終了時期の明示で大きく改善）：https://arxiv.org/abs/2609.31342
+・Gartner 公式プレスリリース「Gartner Survey Finds Only 14% of Customer Service Issues Are Fully Resolved in Self-Service」（2024年8月19日発表・2023年12月に顧客5,728人調査・セルフサービス利用73%/完全解決14%/簡単な用件でも36%・見つからない43%/理解されない45%）：https://www.gartner.com/en/newsroom/press-releases/2024-08-19-gartner-survey-finds-only-14-percent-of-customer-service-issues-are-fully-resolved-in-self-service
+・Gartner 公式プレスリリース「Gartner Survey Finds More Than Half of Customer Service Journeys Now Start on Third-Party Platforms」（2025年7月23日発表・2025年初頭に消費者5,801人調査・外部プラットフォーム開始51%/Z世代74%・自社チャネル内完結22%・外部での解決/発見率平均62%）：https://www.gartner.com/en/newsroom/press-releases/2025-07-23-gartner-survey-finds-more-than-half-of-customer-service-journeys-now-start-on-third-party-platforms
+※arXiv の実験はオープンモデル中心かつ医療・法律を含むベンチマークであり、自社の商用サポート窓口の誤答率そのものを示すものではありません。Gartner の 2 調査はいずれも海外の消費者アンケートであり、日本の法人窓口とは母集団が異なります。
+
+運営：衣株式会社（https://koromo.io/）</description>
+      <itunes:summary>FAQ・ヘルプ管理やAIサポートを入れても、なぜ誤回答が出て問い合わせが減らないのか。結論は「AIの性能よりも、放置された古い資料が正しい答えを上書きしてしまい、さらに公開ページとお客様の探し方がズレているから」です。ルール変更317件を検証した2026年9月の研究（古い資料に従えと指示するとLlamaで66%・Qwenで75%が誤答に反転、一方「いつ効力を失ったか」を明示すると大きめのモデルはほぼ完璧に切り替え）、Gartnerの2つの大規模調査（顧客5,728人・73%がセルフサービスを使うのに自己解決は14%・簡単な用件でも36%・見つからない43%/理解されない45%、消費者5,801人・51%が検索やAIなど外部から開始・自社完結22%）を一次情報から整理し、ほかの仕事と兼ねて窓口を受け持つチームが明日から直せる「知識管理3設計」を約10分で解説します。
+
+※本番組は、衣株式会社が集めた一次情報をもとに、AI音声（音声合成）による2人対談形式で分かりやすく解説する音声コンテンツです。
+
+■ チャプター（目次）
+00:00 ヘルプやFAQを入れても、なぜ問い合わせが減らないのか
+01:06 古い資料で最大75%が誤答に反転する最新実験
+03:35 自己解決14%と外部検索51%が示す窓口のズレ
+06:05 海外の実験と調査を自社に当てはめる前の3つの確認
+07:36 兼務のチームが明日から直せる知識管理3設計
+
+■ 関連リンク
+・入れた知識の範囲でAIが出典つきで答え、判断が要る相談は理由つきで担当者のSlackへ引き継ぐ問い合わせ窓口「Banso（バンソウ）」。サイトのチャット・メール・フォーム・LINEをひとつの受信箱で受け、人が返した会話からAIが次の知識の追加案を作り、公開前に質問で試してから出せます（14日間無料試用・カード登録不要・スタンダードの範囲・AI返信会話50件または500クレジットまで・試用後の自動課金なし）：https://banso.koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep21-banso-stale-faq-knowledge
+・自社の業務への AI 組み込み・開発のご相談（衣株式会社 / koromo）：https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=ep21-banso-stale-faq-knowledge
+
+■ 主な一次出典（確認日：2027-01-02）
+・Ahmed、Poech、Röttger「Stale-Document Poisoning: When Outdated Retrieval Overrides Correct Model Answers」（arXiv:2609.31342・2026年9月25日公開・医療/法律/ソフト/規約の317件の知識逆転ベンチマーク・指示なしでLlama 30%/Qwen 37%、文書準拠指示ありでLlama 66%/Qwen 75%が誤答に反転、最新文書では97〜100%追従・適用終了時期の明示で大きく改善）：https://arxiv.org/abs/2609.31342
+・Gartner 公式プレスリリース「Gartner Survey Finds Only 14% of Customer Service Issues Are Fully Resolved in Self-Service」（2024年8月19日発表・2023年12月に顧客5,728人調査・セルフサービス利用73%/完全解決14%/簡単な用件でも36%・見つからない43%/理解されない45%）：https://www.gartner.com/en/newsroom/press-releases/2024-08-19-gartner-survey-finds-only-14-percent-of-customer-service-issues-are-fully-resolved-in-self-service
+・Gartner 公式プレスリリース「Gartner Survey Finds More Than Half of Customer Service Journeys Now Start on Third-Party Platforms」（2025年7月23日発表・2025年初頭に消費者5,801人調査・外部プラットフォーム開始51%/Z世代74%・自社チャネル内完結22%・外部での解決/発見率平均62%）：https://www.gartner.com/en/newsroom/press-releases/2025-07-23-gartner-survey-finds-more-than-half-of-customer-service-journeys-now-start-on-third-party-platforms
+※arXiv の実験はオープンモデル中心かつ医療・法律を含むベンチマークであり、自社の商用サポート窓口の誤答率そのものを示すものではありません。Gartner の 2 調査はいずれも海外の消費者アンケートであり、日本の法人窓口とは母集団が異なります。
+
+運営：衣株式会社（https://koromo.io/）</itunes:summary>
+      <link>https://koromo.io/?utm_source=podcast&amp;utm_medium=audio&amp;utm_campaign=show</link>
+      <guid isPermaLink="false">koromo-podcast-ep21-banso-stale-faq-knowledge</guid>
+      <pubDate>Sat, 02 Jan 2027 05:29:24 +0000</pubDate>
+      <enclosure url="https://github.com/MotokiKasaharaBansuke/koromo-podcast/releases/download/ep21/ep21-banso-stale-faq-knowledge.m4a" length="14960715" type="audio/x-m4a"/>
+      <itunes:duration>09:59</itunes:duration>
+      <itunes:episode>21</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>衣株式会社（koromo）</itunes:author>
+    </item>
     <item>
       <title>社内AI導入が成果につながらない理由｜95%停滞と余力66%放置を超える業務3設計</title>
       <itunes:title>社内AI導入が成果につながらない理由｜95%停滞と余力66%放置を超える業務3設計</itunes:title>
